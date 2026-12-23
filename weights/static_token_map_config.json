@@ -1,0 +1,7 @@
+{
+  "source_model": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+  "n_tokens": 31365,
+  "dim": 128,
+  "projection": "seed_ctx10k_pca(mean/components)",
+  "note": "static token embeddings projected into 10k contextual seed space; no per-sample contextual extraction"
+}
