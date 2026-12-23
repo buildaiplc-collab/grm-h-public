@@ -1,0 +1,130 @@
+# GRM-H Improved: How It Works (Maze + Pong, Learn-From-Scratch)
+
+This report explains the current live systems in this folder: a maze agent and a
+Pong agent that **learn from scratch** (no expert/BFS teacher), race against
+Random and Tabular-Q baselines, generate their solution from their own
+experience, and write their beliefs as embeddings while learning.
+
+Code: `maze_adelic_ctm_live.py`, `maze_3models_live.py`, `pong_scratch_live.py`,
+`live_maze_pong_both.py`, `live_both_3models.py` (in repo root `prh/v2_3/` and
+copied under `grm-improved/code/`).
+
+---
+
+## 1. Shared architecture (both games)
+
+```
+sensor view (no x,y after start / when hidden)
+  -> HDC encode (hypervector of the local view / observation)
+  -> GRM-1 context (ctxA/ctxB, decaying matrices per emitted primitive)
+  -> GRM-2 delta-rule state S (surprise e_t read before each update)
+  -> Adelic world model (real key + p-adic prefix routing; prediction-error writes)
+  -> CTM ticks (extra refinement when prediction is uncertain)
+  -> action primitive (UP/DOWN/LEFT/RIGHT/STAY) generated from trace memory
+  -> reward (hit/goal) reinforces the experienced segment only
+```
+
+- **No runtime LLM, no backprop.** Learning is local: prediction-error-gated
+  world-model writes, segment reinforcement on reward, GRM context updates.
+- **Beliefs are written while learning** as embeddings:
+  `maze_beliefs_embeddings.npz` (one 1024-d HDC embedding per learned cell +
+  relative positions) and `pong_beliefs_embeddings.npz` (visited-state
+  embeddings), plus `maze_beliefs.json` at the end of maze learning.
+
+## 2. Maze: learn from scratch, generate (no BFS)
+
+1. **Explore:** a frontier/random explorer wanders using only its local view
+   (here + 4 neighbours). Relative pose is dead-reckoned from its own actions
+   and the view's wall information — it never receives global x,y.
+2. **Learn:** it records a relative map (141/144 cells in the measured run,
+   729 steps) and world-model transitions with prediction-error gating.
+3. **Generate:** the solution is *generated from its own successful episode*
+   by loop-pruning (cutting cycles when a pose repeats): 128-step episode ->
+   clean 60-step generated sequence. **No BFS/planning over the true maze.**
+4. **Solve:** beginning view only; each step the trace memory
+   (start view + action history + GRM-1 ctx + GRM-2 state) generates the next
+   primitive; the adelic world model traces the imagined HDC state (CTM ticks).
+
+Measured (headless): learned goal in 729 steps; solve 10/10, 60 steps each.
+
+### Maze race (same maze, from scratch, lockstep steps)
+| Learner | Result |
+|---|---|
+| GRM-H explorer (ours) | **goal at 729 steps** (141 cells) |
+| Random walk | not found in 200,000 steps |
+| Tabular-Q (local-view state) | not found in 200,000 steps; only 13 aliased states |
+
+### GRM-1 vs GRM-2 as the maze trace key (20 eval episodes each)
+| Key | Wins | Avg steps | Keys |
+|---|---:|---:|---:|
+| explicit history (baseline) | 20/20 | 30.0 | 30 |
+| GRM-1 ctxB only | 20/20 | 30.0 | 30 |
+| GRM-2 S[:128] only | 0/20 | 601 | 7 (collapse) |
+| both (+history) | 20/20 | 30.0 | 30 |
+
+GRM-1's decaying context preserved the action-prefix history; GRM-2's
+delta-rule state (beta=0.85) mostly encodes recent actions (targeted
+replacement), so prefixes collided. (Earlier maze, 7x7, path length 30;
+current 25x25 maze path length 60.)
+
+## 3. Pong: temporal reasoning under occlusion
+
+- The ball is **hidden while approaching the paddle** (`vx<0, bx<10`).
+  The agent then receives no ball coordinates — only last-seen/imagined state
+  + current paddle position. This is the temporal-reasoning test: the agent
+  must carry state forward in time.
+- Current code advances an **imagined ball** one physics tick per hidden step
+  (visual-primitive trace with wall bounces) instead of a frozen last-seen.
+  (An earlier frozen-memory version produced the race numbers below; the
+  freeze-vs-advance A/B was interrupted before completing — treat the
+  advancing trace as implemented-but-not-yet-measured.)
+- **Learning is reward-only:** random/frontier exploration, segment
+  reinforcement when a hit occurs, small penalty on the last actions of a
+  missed segment. No expert actions anywhere.
+
+### Pong race to 50 hits (measured, frozen-memory version)
+| Learner | Result |
+|---|---|
+| GRM-H (ours) | **50th hit at 5,571 steps** |
+| Tabular-Q (coarse bins) | 47 hits at that point |
+| Random | 24 hits at that point |
+
+### Greedy eval after learning (20,000 steps)
+| Learner | Hits | Misses |
+|---|---:|---:|
+| Ours | 221 | 446 |
+| Tabular-Q | 207 | 464 |
+| Random | 101 | 606 |
+
+Honest limits: best rally stayed at 1 in greedy eval for ours/Q (no long
+rallies yet); margins over Q are small. Free-form text generation remains
+incoherent without a language constraint layer (see earlier reports).
+
+## 4. Earlier results preserved in this repo
+
+- Pong control (expert-trained, critical occlusion): adelic_mixed_strict
+  (real fine state + p-adic routing, last-seen memory, no fallback, no hidden
+  access) **303 hits / 17 misses / 7.58** vs stateless 269/61/6.72.
+- GRM-1 Pong integration (matrix/control-digit keys): 299/33/7.05.
+- World-model text cosine improved with GRM-2/adelic selectors
+  (0.45 -> 0.67 -> 0.81 for the adelic NN), but decoded text is not coherent.
+- Memory (v2.3 exact-key): 1.000/0.987/0.987/0.967/0.963 @100..10000.
+
+## 5. Run it
+
+```powershell
+cd C:\Users\ola\downloads\grm\zero_transfer
+python prh/v2_3/maze_3models_live.py        # maze: 3 models playing
+python prh/v2_3/pong_scratch_live.py        # pong: race + play
+python prh/v2_3/live_both_3models.py        # both games, 3 models each, one window
+```
+
+Controls: `+`/`-` speed, `Space` pause, `R` restart.
+
+## 6. What is NOT claimed
+
+- Not a general pathfinder at solve time: the maze solution is generated from
+  the agent's own experienced trajectory (loop-pruned), then replayed via
+  trace memory. It does not search a true map (no BFS teacher/planner).
+- Pong PLAY is a learned exact-state policy; it does not plan long rallies.
+- No coherent free-form text generation; no PRH proof.
