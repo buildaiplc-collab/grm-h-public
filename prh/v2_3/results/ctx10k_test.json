@@ -1,0 +1,40 @@
+{
+  "config": {
+    "source_model": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "method": "contextual_last_pooling_pca128",
+    "n_units": 10000,
+    "dim": 128,
+    "threads": 4,
+    "batch": 32,
+    "seconds_extract": 818.553707900006,
+    "note": "Contextual-only Platonic map for math+english chat. No runtime model load."
+  },
+  "purity": 0.9875999999999999,
+  "n_transitions": 539,
+  "outputs": [
+    {
+      "prompt": "hello how are you",
+      "text": "hello how are you fix the river today but later engineer remembered house last night addly gravityed comeed"
+    },
+    {
+      "prompt": "what is 2 plus 2",
+      "text": "what is 2 plus 2 equals 26 minus 4 37 406 energyed gravitying havely comeed stoped hears addly remembers"
+    },
+    {
+      "prompt": "the cat sat on",
+      "text": "the cat sat on today but later soccer match was in the lab today woman addly hears gravitying"
+    },
+    {
+      "prompt": "can you help me",
+      "text": "can you help me off the river today but later engineer fixed addly stoped gravityed womaner gravitying comeed"
+    },
+    {
+      "prompt": "9 minus 4 equals",
+      "text": "9 minus 4 equals 68 plus 14 49 211 39 minus 2 equals 130 plus 11 34 30"
+    },
+    {
+      "prompt": "i feel happy today",
+      "text": "i feel happy today but later the river yesterday addly stoped gravitying womaner gravityed comeed musicing harmonyer hears"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "rows": [
+    {
+      "section": "representation",
+      "metric": "n_units",
+      "value": 100500.0
+    },
+    {
+      "section": "representation",
+      "metric": "dim",
+      "value": 128.0
+    },
+    {
+      "section": "representation",
+      "metric": "mean_nn5_cosine",
+      "value": 0.8915109100937844
+    },
+    {
+      "section": "grassmann",
+      "metric": "antisymmetry_max_abs",
+      "value": 0.0
+    },
+    {
+      "section": "grassmann",
+      "metric": "self_wedge_max_abs",
+      "value": 0.0
+    },
+    {
+      "section": "grassmann",
+      "metric": "attention_score_cat_dog",
+      "value": 0.8587461709967608
+    },
+    {
+      "section": "grassmann",
+      "metric": "attention_score_cat_matrix",
+      "value": 0.7736066699020278
+    },
+    {
+      "section": "grassmann",
+      "metric": "semantic_gt_unrelated",
+      "value": 1.0
+    },
+    {
+      "section": "grm1",
+      "metric": "exhaustive_16bit_decode_correct",
+      "value": 65536.0
+    },
+    {
+      "section": "grm1",
+      "metric": "exhaustive_16bit_decode_total",
+      "value": 65536.0
+    },
+    {
+      "section": "grm1",
+      "metric": "outer_product_shape_4x4",
+      "value": 1.0
+    },
+    {
+      "section": "grm1",
+      "metric": "outer_product_nonzero",
+      "value": 6.0
+    },
+    {
+      "section": "grm1",
+      "metric": "ctxA_norm_after_10",
+      "value": 0.4658513618306213
+    },
+    {
+      "section": "grm1",
+      "metric": "ctxB_norm_after_10",
+      "value": 1.2483429264187584
+    },
+    {
+      "section": "grm1",
+      "metric": "ctxB_gt_ctxA_persistence",
+      "value": 1.0
+    },
+    {
+      "section": "hdc",
+      "metric": "self_retrieval_top1",
+      "value": 1.0
+    },
+    {
+      "section": "hdc",
+      "metric": "noisy_20pct_retrieval_top1",
+      "value": 1.0
+    },
+    {
+      "section": "context",
+      "metric": "retrieved_context_items",
+      "value": 2.0
+    },
+    {
+      "section": "sequence",
+      "metric": "predict_the_cat_top1_is_sat",
+      "value": 0.0
+    },
+    {
+      "section": "generation",
+      "metric": "generated_nonempty",
+      "value": 1.0
+    },
+    {
+      "section": "generation",
+      "metric": "contains_cat_sat",
+      "value": 0.0
+    },
+    {
+      "section": "runtime",
+      "metric": "runtime_model_loaded",
+      "value": 0.0
+    },
+    {
+      "section": "runtime",
+      "metric": "eval_seconds",
+      "value": 1.6338830999957281
+    }
+  ],
+  "status": {
+    "runtime_model_loaded": false,
+    "map_dir": "C:\\Users\\ola\\downloads\\grm\\zero_transfer\\prh\\v2\\map",
+    "n_units": 100500,
+    "dim": 128,
+    "hdc_dim": 10000,
+    "working": 2,
+    "long_term": 0,
+    "episodic": 0,
+    "relations": 0,
+    "seq_contexts": 3,
+    "grm_nids": 0
+  }
+}

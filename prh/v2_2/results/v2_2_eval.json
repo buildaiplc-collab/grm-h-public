@@ -1,0 +1,213 @@
+{
+  "rows": [
+    {
+      "case": "B_baseline_bundled",
+      "metric": "top1",
+      "value": 0.28,
+      "n": 100
+    },
+    {
+      "case": "B_baseline_bundled",
+      "metric": "top5",
+      "value": 0.44,
+      "n": 100
+    },
+    {
+      "case": "B_baseline_bundled",
+      "metric": "qms",
+      "value": 0.03969400000642054,
+      "n": 100
+    },
+    {
+      "case": "C_hierarchical",
+      "metric": "top1",
+      "value": 1.0,
+      "n": 100
+    },
+    {
+      "case": "C_hierarchical",
+      "metric": "top5",
+      "value": 1.0,
+      "n": 100
+    },
+    {
+      "case": "C_hierarchical",
+      "metric": "qms",
+      "value": 0.41802399995503947,
+      "n": 100
+    },
+    {
+      "case": "B_baseline_bundled",
+      "metric": "top1",
+      "value": 0.04,
+      "n": 500
+    },
+    {
+      "case": "B_baseline_bundled",
+      "metric": "top5",
+      "value": 0.12,
+      "n": 500
+    },
+    {
+      "case": "B_baseline_bundled",
+      "metric": "qms",
+      "value": 0.060501500011014286,
+      "n": 500
+    },
+    {
+      "case": "C_hierarchical",
+      "metric": "top1",
+      "value": 0.985,
+      "n": 500
+    },
+    {
+      "case": "C_hierarchical",
+      "metric": "top5",
+      "value": 0.99,
+      "n": 500
+    },
+    {
+      "case": "C_hierarchical",
+      "metric": "qms",
+      "value": 1.9207530000130646,
+      "n": 500
+    },
+    {
+      "case": "B_baseline_bundled",
+      "metric": "top1",
+      "value": 0.0,
+      "n": 1000
+    },
+    {
+      "case": "B_baseline_bundled",
+      "metric": "top5",
+      "value": 0.025,
+      "n": 1000
+    },
+    {
+      "case": "B_baseline_bundled",
+      "metric": "qms",
+      "value": 0.16004550001525786,
+      "n": 1000
+    },
+    {
+      "case": "C_hierarchical",
+      "metric": "top1",
+      "value": 0.975,
+      "n": 1000
+    },
+    {
+      "case": "C_hierarchical",
+      "metric": "top5",
+      "value": 0.975,
+      "n": 1000
+    },
+    {
+      "case": "C_hierarchical",
+      "metric": "qms",
+      "value": 2.2871154999666032,
+      "n": 1000
+    },
+    {
+      "case": "B_baseline_bundled",
+      "metric": "top1",
+      "value": 0.0,
+      "n": 5000
+    },
+    {
+      "case": "B_baseline_bundled",
+      "metric": "top5",
+      "value": 0.0,
+      "n": 5000
+    },
+    {
+      "case": "B_baseline_bundled",
+      "metric": "qms",
+      "value": 0.5874650000259862,
+      "n": 5000
+    },
+    {
+      "case": "C_hierarchical",
+      "metric": "top1",
+      "value": 0.26,
+      "n": 5000
+    },
+    {
+      "case": "C_hierarchical",
+      "metric": "top5",
+      "value": 0.27,
+      "n": 5000
+    },
+    {
+      "case": "C_hierarchical",
+      "metric": "qms",
+      "value": 7.871850000010454,
+      "n": 5000
+    },
+    {
+      "case": "D_temporal_sync",
+      "metric": "steps_to_stop",
+      "value": 2.0
+    },
+    {
+      "case": "D_temporal_sync",
+      "metric": "converged",
+      "value": 1.0
+    },
+    {
+      "case": "D_temporal_sync",
+      "metric": "base_top_idx",
+      "value": 1.0
+    },
+    {
+      "case": "D_temporal_sync",
+      "metric": "sync_top_idx",
+      "value": 1.0
+    },
+    {
+      "case": "D_temporal_sync",
+      "metric": "sync_changed_ranking",
+      "value": 0.0
+    },
+    {
+      "case": "E_world_model",
+      "metric": "n_entities",
+      "value": 2.0
+    },
+    {
+      "case": "E_world_model",
+      "metric": "n_states",
+      "value": 4.0
+    },
+    {
+      "case": "E_world_model",
+      "metric": "n_events",
+      "value": 1.0
+    },
+    {
+      "case": "E_world_model",
+      "metric": "has_relation_buy",
+      "value": 1.0
+    },
+    {
+      "case": "E_world_model",
+      "metric": "contradiction_detected",
+      "value": 0.0
+    },
+    {
+      "case": "E_world_model",
+      "metric": "contradiction_case_detected",
+      "value": 1.0
+    },
+    {
+      "case": "meta",
+      "metric": "runtime_model_loaded",
+      "value": 0.0
+    },
+    {
+      "case": "meta",
+      "metric": "seconds",
+      "value": 4.830761600002006
+    }
+  ]
+}

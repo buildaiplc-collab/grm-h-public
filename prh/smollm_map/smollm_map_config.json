@@ -1,0 +1,85 @@
+{
+  "primary_source": "SmolLM2-360M-Instruct-Q4_K_M.gguf (frozen, offline extraction only)",
+  "architecture": {
+    "hidden_dim": 960,
+    "n_blocks": 32,
+    "vocab": 49152,
+    "tokenizer": "gpt2/smollm"
+  },
+  "selected_representation": "contextual_last_pooling_pca128",
+  "selected_reason": "best practical measured retention on this dataset (nn5=0.904, purity=0.321, compact 128d); static also saved",
+  "pca_dim": 128,
+  "pca_fit": "fit on fit split only (227/325), deterministic seed 0",
+  "hdc_dim": 10000,
+  "rp_seed": 1,
+  "role_seed": 2,
+  "n_units": 325,
+  "runtime_rule": "After map construction do not load SmolLM/MiniCPM; do not run transformer inference; load this map only.",
+  "evaluation_rows": [
+    {
+      "repr": "static",
+      "dim": 64,
+      "recon_cosine": 0.6064366102218628,
+      "nn5": 0.6183673469387756,
+      "purity": 0.25,
+      "cumvar": 0.6538096799877505
+    },
+    {
+      "repr": "static",
+      "dim": 128,
+      "recon_cosine": 0.6671414971351624,
+      "nn5": 0.6387755102040816,
+      "purity": 0.21428571428571427,
+      "cumvar": 0.8817074761720547
+    },
+    {
+      "repr": "static",
+      "dim": 256,
+      "recon_cosine": 0.7626577615737915,
+      "nn5": 0.7,
+      "purity": 0.25,
+      "cumvar": 0.9999999999999994
+    },
+    {
+      "repr": "static",
+      "dim": 512,
+      "recon_cosine": 0.8590133190155029,
+      "nn5": 0.7448979591836735,
+      "purity": 0.32142857142857145,
+      "cumvar": 1.0
+    },
+    {
+      "repr": "contextual",
+      "dim": 64,
+      "recon_cosine": 0.989471435546875,
+      "nn5": 0.8959183673469387,
+      "purity": 0.32142857142857145,
+      "cumvar": 0.99421396953834
+    },
+    {
+      "repr": "contextual",
+      "dim": 128,
+      "recon_cosine": 0.9916141033172607,
+      "nn5": 0.9040816326530612,
+      "purity": 0.32142857142857145,
+      "cumvar": 0.9996918979655535
+    },
+    {
+      "repr": "contextual",
+      "dim": 256,
+      "recon_cosine": 0.9932045340538025,
+      "nn5": 0.9040816326530613,
+      "purity": 0.32142857142857145,
+      "cumvar": 0.9999999999999994
+    },
+    {
+      "repr": "contextual",
+      "dim": 512,
+      "recon_cosine": 0.9957008361816406,
+      "nn5": 0.9,
+      "purity": 0.32142857142857145,
+      "cumvar": 0.9999999999999998
+    }
+  ],
+  "limitation": "325-sample dataset saturates PCA rank (<=227 nonzero PCs); cumvar=1.0 indicates dataset-rank saturation, not full model-space capture."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "prh_aligned_shared_static_v1",
+  "representation": "static token embeddings (GGUF token_embd, frozen)",
+  "models": {
+    "minicpm": "C:/Users/ola/downloads/MiniCPM5-15B-A2.5B-Q4_K_M.gguf (2048d, 28 layers, gpt2/minicpm5)",
+    "smollm": "C:/Users/ola/downloads/gguf-memit/models/SmolLM2-360M-Instruct-Q4_K_M.gguf (960d, 32 layers, gpt2/smollm)"
+  },
+  "pca_dim": 128,
+  "split": "deterministic permutation seed=0, 70/30 fit/eval, fit_n=227 eval_n=98 (325 shared units)",
+  "alignment": "orthogonal Procrustes fit on fit split only; MiniCPM->SmolLM space; shared = l2norm((aligned_minicpm + smollm)/2)",
+  "hdc": {
+    "dim": 10000,
+    "projection": "fixed Gaussian RP seed=1",
+    "encoding": "bipolar sign",
+    "memory": "n-gram orders 1-3 role-bound additive binding/bundling"
+  },
+  "generator": "autoregressive HDC associative memory; no neural LM at inference",
+  "artifacts": [
+    "prh/data/smollm_static.npz",
+    "data/embeddings_static.npz",
+    "data/extraction_metadata.json"
+  ]
+}

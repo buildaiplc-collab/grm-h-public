@@ -1,0 +1,10 @@
+{
+  "source_model": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+  "n_units": 1000,
+  "dim": 128,
+  "hybrid_alpha_contextual": 0.65,
+  "has_contextual": true,
+  "pooling": "last",
+  "pca_fit": "fit split 70% deterministic seed0",
+  "note": "hybrid = normalize(alpha*norm(ctx_960d) + (1-alpha)*norm(static_960d)) then PCA-128. No runtime model load."
+}

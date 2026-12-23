@@ -1,0 +1,6 @@
+{
+  "source_model": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+  "mode": "static_embedding_only",
+  "n_pairs": 1550,
+  "note": "Offline transition experience from frozen SmolLM. Runtime must not load model. next_text stores detokenized next token."
+}

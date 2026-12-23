@@ -1,0 +1,17 @@
+{
+  "source_model": "C:\\Users\\ola\\downloads\\gguf-memit\\models\\SmolLM2-360M-Instruct-Q4_K_M.gguf",
+  "architecture": "llama",
+  "model_name": "Smollm2 360M 8k Lc100K Mix1 Ep2",
+  "hidden_dim": 960,
+  "n_blocks": 32,
+  "vocab": 49152,
+  "tokenizer": "gpt2/smollm",
+  "n_units": 100500,
+  "pca_dim": 128,
+  "fit_n": 20000,
+  "eval_n": 65425,
+  "test_n": 15075,
+  "pca_fit_split": "first 20000 of deterministic permute seed 0 (capped at 70%)",
+  "extraction": "static mean-pool of token_embd rows over greedy tokenizer (no transformer forward pass)",
+  "runtime_rule": "no model load at runtime; use this map only"
+}

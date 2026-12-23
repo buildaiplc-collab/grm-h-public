@@ -1,0 +1,10 @@
+{
+  "source_model": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+  "method": "contextual_last_pooling_pca128",
+  "n_units": 10000,
+  "dim": 128,
+  "threads": 4,
+  "batch": 32,
+  "seconds_extract": 818.553707900006,
+  "note": "Contextual-only Platonic map for math+english chat. No runtime model load."
+}

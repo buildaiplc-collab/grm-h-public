@@ -1,0 +1,89 @@
+{
+  "rows": [
+    {
+      "metric": "exhaustive_16bit_correct",
+      "value": 65536
+    },
+    {
+      "metric": "exhaustive_16bit_total",
+      "value": 65536
+    },
+    {
+      "metric": "example_hi",
+      "value": 68
+    },
+    {
+      "metric": "example_lo",
+      "value": 4137
+    },
+    {
+      "metric": "r1",
+      "value": [
+        0.0,
+        0.0,
+        0.26666666666666666,
+        0.26666666666666666
+      ]
+    },
+    {
+      "metric": "r2",
+      "value": [
+        0.06666666666666667,
+        0.0,
+        0.13333333333333333,
+        0.6
+      ]
+    },
+    {
+      "metric": "M_shape",
+      "value": [
+        4,
+        4
+      ]
+    },
+    {
+      "metric": "M_sum",
+      "value": 0.4266666666666667
+    },
+    {
+      "metric": "ctxA_norm_after_1",
+      "value": 0.23315336975296003
+    },
+    {
+      "metric": "ctxB_norm_after_1",
+      "value": 0.23315336975296003
+    },
+    {
+      "metric": "ctxA_norm_after_2",
+      "value": 0.34973005462944
+    },
+    {
+      "metric": "ctxB_norm_after_2",
+      "value": 0.4313337340429761
+    },
+    {
+      "metric": "ctxB_greater_than_ctxA",
+      "value": true
+    },
+    {
+      "metric": "nid_stable",
+      "value": true
+    },
+    {
+      "metric": "nid_lookup_ok",
+      "value": true
+    },
+    {
+      "metric": "n_blocks_for_128d",
+      "value": 8
+    },
+    {
+      "metric": "n_matrices_for_128d",
+      "value": 8
+    },
+    {
+      "metric": "block_is_32bit",
+      "value": true
+    }
+  ]
+}

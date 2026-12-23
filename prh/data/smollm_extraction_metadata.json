@@ -1,0 +1,1649 @@
+{
+  "model_path": "C:\\Users\\ola\\downloads\\gguf-memit\\models\\SmolLM2-360M-Instruct-Q4_K_M.gguf",
+  "architecture": "llama",
+  "model_name": "Smollm2 360M 8k Lc100K Mix1 Ep2",
+  "embedding_length": 960,
+  "n_blocks": 32,
+  "vocab_size": 49152,
+  "tokenizer_model": "gpt2",
+  "tokenizer_pre": "smollm",
+  "file_type": 15,
+  "n_units": 325,
+  "static_method": "mean of token_embd rows over greedy-longest-match BPE tokens (approximation)",
+  "contextual_method": "llama-server --embedding --pooling last; /v1/embeddings; final hidden state",
+  "contextual_shape": [
+    325,
+    960
+  ],
+  "static_shape": [
+    325,
+    960
+  ],
+  "units": [
+    {
+      "text": "a",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "b",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "c",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "d",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "e",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "f",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "g",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "h",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "i",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "j",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "k",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "l",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "m",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "n",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "o",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "p",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "q",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "r",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "s",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "t",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "u",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "v",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "w",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "x",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "y",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "z",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "A",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "B",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "C",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "D",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "E",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "F",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "G",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "H",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "I",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "J",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "K",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "L",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "M",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "N",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "O",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "P",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "Q",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "R",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "S",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "T",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "U",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "V",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "W",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "X",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "Y",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "Z",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "0",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "1",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "2",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "3",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "4",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "5",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "6",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "7",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "8",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "9",
+      "kind": "char",
+      "group": "alnum"
+    },
+    {
+      "text": "!",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "\"",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "#",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "$",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "%",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "&",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "'",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "(",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": ")",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "*",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "+",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": ",",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "-",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": ".",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "/",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": ":",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": ";",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "<",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "=",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": ">",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "?",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "@",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "[",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "\\",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "]",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "^",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "_",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "`",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "{",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "|",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "}",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "~",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": " ",
+      "kind": "char",
+      "group": "punct"
+    },
+    {
+      "text": "th",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "he",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "in",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "er",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "an",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "ou",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "ea",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "ng",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "st",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "en",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "at",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "on",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "es",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "or",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "ti",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "hi",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "as",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "to",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "ma",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "me",
+      "kind": "combo",
+      "group": "bigram"
+    },
+    {
+      "text": "cat",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "dog",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "horse",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "bird",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "fish",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "mouse",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "lion",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "tiger",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "bear",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "wolf",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "duck",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "frog",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "snake",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "goat",
+      "kind": "word",
+      "group": "animals"
+    },
+    {
+      "text": "red",
+      "kind": "word",
+      "group": "colors"
+    },
+    {
+      "text": "blue",
+      "kind": "word",
+      "group": "colors"
+    },
+    {
+      "text": "green",
+      "kind": "word",
+      "group": "colors"
+    },
+    {
+      "text": "yellow",
+      "kind": "word",
+      "group": "colors"
+    },
+    {
+      "text": "black",
+      "kind": "word",
+      "group": "colors"
+    },
+    {
+      "text": "white",
+      "kind": "word",
+      "group": "colors"
+    },
+    {
+      "text": "brown",
+      "kind": "word",
+      "group": "colors"
+    },
+    {
+      "text": "pink",
+      "kind": "word",
+      "group": "colors"
+    },
+    {
+      "text": "purple",
+      "kind": "word",
+      "group": "colors"
+    },
+    {
+      "text": "orange",
+      "kind": "word",
+      "group": "colors"
+    },
+    {
+      "text": "bread",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "cheese",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "apple",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "rice",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "milk",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "cake",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "soup",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "salad",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "grape",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "lemon",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "peach",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "melon",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "carrot",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "potato",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "onion",
+      "kind": "word",
+      "group": "foods"
+    },
+    {
+      "text": "table",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "chair",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "door",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "window",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "house",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "room",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "floor",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "wall",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "roof",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "book",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "cup",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "spoon",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "knife",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "plate",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "lamp",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "key",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "clock",
+      "kind": "word",
+      "group": "household"
+    },
+    {
+      "text": "run",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "walk",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "jump",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "read",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "write",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "sing",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "swim",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "eat",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "sleep",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "speak",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "laugh",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "climb",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "open",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "close",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "buy",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "sell",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "build",
+      "kind": "word",
+      "group": "verbs"
+    },
+    {
+      "text": "sun",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "moon",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "star",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "tree",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "flower",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "leaf",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "stone",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "rain",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "snow",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "wind",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "cloud",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "earth",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "fire",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "water",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "forest",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "river",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "mountain",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "garden",
+      "kind": "word",
+      "group": "nature"
+    },
+    {
+      "text": "about",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "above",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "across",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "afraid",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "afternoon",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "along",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "and",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "arrived",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "barked",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "blanket",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "blew",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "boats",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "bought",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "brave",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "burned",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "busy",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "can",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "chased",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "children",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "clear",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "corner",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "cried",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "dark",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "ducks",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "evening",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "fell",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "flew",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "flowed",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "flowers",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "fruit",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "full",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "gulls",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "harbour",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "hill",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "hurried",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "into",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "its",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "knight",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "left",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "light",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "lighthouse",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "made",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "mat",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "mended",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "morning",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "near",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "nets",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "night",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "oak",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "of",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "old",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "opened",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "over",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "paddled",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "passengers",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "people",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "played",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "poured",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "quiet",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "ran",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "rested",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "rode",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "rooftops",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "sat",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "sea",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "she",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "shone",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "shop",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "showed",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "silver",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "six",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "slept",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "slowly",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "small",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "softly",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "sold",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "station",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "stood",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "street",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "swam",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "the",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "through",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "touched",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "toward",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "town",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "train",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "trees",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "under",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "walked",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "was",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "watched",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "watered",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "with",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "wooden",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "workers",
+      "kind": "word",
+      "group": "corpus"
+    },
+    {
+      "text": "the cat sat on the mat",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "the cat sat on the rug",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "she read a book in the garden",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "he read a book in the garden",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "the dog barked at the cat",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "the dog barked at the mouse",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "a bird flew over the house",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "a bird flew over the hill",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "the sun shone over the hill",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "the moon shone over the hill",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "fish swam in the clear river",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "ducks swam in the clear river",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "snow fell softly on the quiet town",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "rain fell softly on the quiet town",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "children played in the snow",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "children played in the garden",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "she watered the flowers with a silver can",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "she watered the flowers with a wooden can",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "the train arrived at the station",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "the train left the station",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "workers mended nets on the harbour wall",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "workers mended nets on the wooden wall",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "the old lighthouse watched over the harbour",
+      "kind": "phrase",
+      "group": "pair"
+    },
+    {
+      "text": "the old lighthouse watched over the town",
+      "kind": "phrase",
+      "group": "pair"
+    }
+  ]
+}

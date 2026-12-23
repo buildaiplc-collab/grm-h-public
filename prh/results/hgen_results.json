@@ -1,0 +1,241 @@
+{
+  "results": [
+    {
+      "name": "A_prh_aligned_hybrid",
+      "space": "aligned_shared",
+      "rep_mode": "hybrid",
+      "shuffle_align": false,
+      "random_vecs": false,
+      "orders": "(1, 2, 3)",
+      "next_token_top1": 0.2641509433962264,
+      "next_token_top5": 0.3584905660377358,
+      "pseudo_ppl": 205.94269212228076,
+      "n": 106,
+      "seq_next_top1": 0.22826086956521738
+    },
+    {
+      "name": "B_prh_aligned_continuous",
+      "space": "aligned_shared",
+      "rep_mode": "continuous",
+      "shuffle_align": false,
+      "random_vecs": false,
+      "orders": "(1, 2, 3)",
+      "next_token_top1": 0.18867924528301888,
+      "next_token_top5": 0.2641509433962264,
+      "pseudo_ppl": 104.97186638300272,
+      "n": 106,
+      "seq_next_top1": 0.14130434782608695
+    },
+    {
+      "name": "C_prh_aligned_bipolar",
+      "space": "aligned_shared",
+      "rep_mode": "bipolar",
+      "shuffle_align": false,
+      "random_vecs": false,
+      "orders": "(1, 2, 3)",
+      "next_token_top1": 0.2641509433962264,
+      "next_token_top5": 0.3584905660377358,
+      "pseudo_ppl": 1294.1755681505444,
+      "n": 106,
+      "seq_next_top1": 0.22826086956521738
+    },
+    {
+      "name": "D_minicpm_only_static",
+      "space": "minicpm",
+      "rep_mode": "hybrid",
+      "shuffle_align": false,
+      "random_vecs": false,
+      "orders": "(1, 2, 3)",
+      "next_token_top1": 0.29245283018867924,
+      "next_token_top5": 0.3490566037735849,
+      "pseudo_ppl": 162.35074138133288,
+      "n": 106,
+      "seq_next_top1": 0.2608695652173913
+    },
+    {
+      "name": "E_smollm_only_static",
+      "space": "smollm",
+      "rep_mode": "hybrid",
+      "shuffle_align": false,
+      "random_vecs": false,
+      "orders": "(1, 2, 3)",
+      "next_token_top1": 0.25471698113207547,
+      "next_token_top5": 0.3490566037735849,
+      "pseudo_ppl": 226.47214087490187,
+      "n": 106,
+      "seq_next_top1": 0.21739130434782608
+    },
+    {
+      "name": "F_unaligned_concat",
+      "space": "unaligned_concat",
+      "rep_mode": "hybrid",
+      "shuffle_align": false,
+      "random_vecs": false,
+      "orders": "(1, 2, 3)",
+      "next_token_top1": 0.2830188679245283,
+      "next_token_top5": 0.3490566037735849,
+      "pseudo_ppl": 206.05872295370284,
+      "n": 106,
+      "seq_next_top1": 0.25
+    },
+    {
+      "name": "G_random_vectors",
+      "space": "aligned_shared",
+      "rep_mode": "hybrid",
+      "shuffle_align": false,
+      "random_vecs": true,
+      "orders": "(1, 2, 3)",
+      "next_token_top1": 0.27358490566037735,
+      "next_token_top5": 0.33962264150943394,
+      "pseudo_ppl": 179.72797391850864,
+      "n": 106,
+      "seq_next_top1": 0.2391304347826087
+    },
+    {
+      "name": "H_shuffled_alignment",
+      "space": "aligned_shared",
+      "rep_mode": "hybrid",
+      "shuffle_align": true,
+      "random_vecs": false,
+      "orders": "(1, 2, 3)",
+      "next_token_top1": 0.19811320754716982,
+      "next_token_top5": 0.33962264150943394,
+      "pseudo_ppl": 2665.42803975464,
+      "n": 106,
+      "seq_next_top1": 0.22826086956521738
+    },
+    {
+      "name": "I_no_hdc_continuous_only",
+      "space": "aligned_shared",
+      "rep_mode": "continuous",
+      "shuffle_align": false,
+      "random_vecs": false,
+      "orders": "(1, 2, 3)",
+      "next_token_top1": 0.18867924528301888,
+      "next_token_top5": 0.2641509433962264,
+      "pseudo_ppl": 104.97186638300272,
+      "n": 106,
+      "seq_next_top1": 0.14130434782608695
+    },
+    {
+      "name": "J_order1_only",
+      "space": "aligned_shared",
+      "rep_mode": "hybrid",
+      "shuffle_align": false,
+      "random_vecs": false,
+      "orders": "(1,)",
+      "next_token_top1": 0.18867924528301888,
+      "next_token_top5": 0.33962264150943394,
+      "pseudo_ppl": 79.4993934656996,
+      "n": 106,
+      "seq_next_top1": 0.14130434782608695
+    },
+    {
+      "name": "K_order12",
+      "space": "aligned_shared",
+      "rep_mode": "hybrid",
+      "shuffle_align": false,
+      "random_vecs": false,
+      "orders": "(1, 2)",
+      "next_token_top1": 0.2641509433962264,
+      "next_token_top5": 0.33962264150943394,
+      "pseudo_ppl": 90.85852178948942,
+      "n": 106,
+      "seq_next_top1": 0.22826086956521738
+    }
+  ],
+  "samples": {
+    "A_prh_aligned_hybrid": [
+      "<bos> the cat <eos> along the through <eos> passengers the into <eos> harbour the along <eos> forest the along <eos> hill the through",
+      "<bos> the sun <eos> along the through <eos> passengers the into <eos> harbour the along <eos> forest the along <eos> hill the through",
+      "<bos> the wind <eos> along the through <eos> passengers the into <eos> harbour the along <eos> forest the along <eos> hill the through",
+      "<bos> he read <eos> harbour the along <eos> passengers the through <eos> forest the into <eos> passengers the along <eos> harbour the along",
+      "<bos> the garden <eos> along the through <eos> passengers the into <eos> harbour the along <eos> forest the along <eos> hill the through"
+    ],
+    "B_prh_aligned_continuous": [
+      "<bos> the cat sat on the mat <eos> mat <eos> <eos> mat <eos> <eos> mat <eos> <eos> mat <eos> <eos> mat <eos> <eos>",
+      "<bos> the sun <eos> <eos> sun <eos> <eos> sun <eos> <eos> sun <eos> <eos> sun <eos> <eos> sun <eos> <eos> sun <eos> <eos>",
+      "<bos> the wind <bos> the cat sat on the mat <eos> mat <eos> <eos> mat <eos> <eos> mat <eos> <eos> mat <eos> <eos>",
+      "<bos> he read he he she opened the door and walked into the garden <eos> <eos> garden <eos> <eos> garden <eos> <eos> garden",
+      "<bos> the garden <eos> <eos> garden <eos> <eos> garden <eos> <eos> garden <eos> <eos> garden <eos> <eos> garden <eos> <eos> garden <eos> <eos>"
+    ],
+    "C_prh_aligned_bipolar": [
+      "<bos> the cat <eos> along the through <eos> passengers the into <eos> harbour the along <eos> forest the along <eos> hill the through",
+      "<bos> the sun <eos> along the through <eos> passengers the into <eos> harbour the along <eos> forest the along <eos> hill the through",
+      "<bos> the wind <eos> along the through <eos> passengers the into <eos> harbour the along <eos> forest the along <eos> hill the through",
+      "<bos> he read <eos> harbour the along <eos> passengers the through <eos> forest the into <eos> passengers the along <eos> harbour the along",
+      "<bos> the garden <eos> along the through <eos> passengers the into <eos> harbour the along <eos> forest the along <eos> hill the through"
+    ],
+    "D_minicpm_only_static": [
+      "<bos> the cat <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the",
+      "<bos> the sun <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos>",
+      "<bos> the wind <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the",
+      "<bos> he read <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the",
+      "<bos> the garden <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the"
+    ],
+    "E_smollm_only_static": [
+      "<bos> the cat <eos> boats the along <eos> harbour the through <eos> forest the into <eos> passengers the through <eos> boats the along",
+      "<bos> the sun <eos> boats the along <eos> harbour the through <eos> forest the into <eos> passengers the through <eos> boats the along",
+      "<bos> the wind <eos> harbour the through <eos> forest the along <eos> boats the into <eos> passengers the through <eos> harbour the through",
+      "<bos> he read <eos> harbour the through <eos> forest the along <eos> boats the into <eos> passengers the through <eos> harbour the through",
+      "<bos> the garden <eos> harbour the through <eos> forest the along <eos> boats the into <eos> passengers the through <eos> harbour the through"
+    ],
+    "F_unaligned_concat": [
+      "<bos> the cat <eos> through the into <eos> passengers the along <eos> boats the through <eos> forest the through <eos> station the into",
+      "<bos> the sun <eos> through the into <eos> passengers the along <eos> boats the through <eos> forest the through <eos> station the into",
+      "<bos> the wind <eos> through the into <eos> passengers the along <eos> boats the through <eos> forest the through <eos> station the into",
+      "<bos> he read <eos> table the through <eos> forest the into <eos> passengers the along <eos> boats the through <eos> station the through",
+      "<bos> the garden <eos> through the into <eos> passengers the along <eos> boats the through <eos> forest the through <eos> station the into"
+    ],
+    "G_random_vectors": [
+      "<bos> the cat <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos>",
+      "<bos> the sun <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the",
+      "<bos> the wind <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the",
+      "<bos> he read <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos>",
+      "<bos> the garden <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the"
+    ],
+    "H_shuffled_alignment": [
+      "<bos> the cat <eos> <eos> the the poured <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the poured <eos> <eos>",
+      "<bos> the sun <eos> <eos> the the poured <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the poured <eos> <eos>",
+      "<bos> the wind <eos> <eos> the the poured <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the poured <eos> <eos>",
+      "<bos> he read the poured <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the poured <eos> <eos> the the <eos>",
+      "<bos> the garden <eos> <eos> the the poured <eos> <eos> the the <eos> <eos> the the <eos> <eos> the the poured <eos> <eos>"
+    ],
+    "I_no_hdc_continuous_only": [
+      "<bos> the cat sat on the mat <eos> mat <eos> <eos> mat <eos> <eos> mat <eos> <eos> mat <eos> <eos> mat <eos> <eos>",
+      "<bos> the sun <eos> <eos> sun <eos> <eos> sun <eos> <eos> sun <eos> <eos> sun <eos> <eos> sun <eos> <eos> sun <eos> <eos>",
+      "<bos> the wind <bos> the cat sat on the mat <eos> mat <eos> <eos> mat <eos> <eos> mat <eos> <eos> mat <eos> <eos>",
+      "<bos> he read he he she opened the door and walked into the garden <eos> <eos> garden <eos> <eos> garden <eos> <eos> garden",
+      "<bos> the garden <eos> <eos> garden <eos> <eos> garden <eos> <eos> garden <eos> <eos> garden <eos> <eos> garden <eos> <eos> garden <eos> <eos>"
+    ],
+    "J_order1_only": [
+      "<bos> the cat the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos>",
+      "<bos> the sun <eos> forest the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos>",
+      "<bos> the wind <eos> forest the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos>",
+      "<bos> he read knight <eos> forest the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the",
+      "<bos> the garden <eos> forest the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos> the <bos>"
+    ],
+    "K_order12": [
+      "<bos> the cat <eos> along the through <eos> passengers the into <eos> harbour the <bos> the door <eos> along the through <eos> passengers",
+      "<bos> the sun <eos> along the through <eos> passengers the into <eos> harbour the <bos> the door <eos> along the through <eos> passengers",
+      "<bos> the wind <eos> along the through <eos> passengers the into <eos> harbour the <bos> the door <eos> along the through <eos> passengers",
+      "<bos> he read <eos> passengers the along <eos> harbour the through <eos> forest the <bos> the door <eos> passengers the along <eos> harbour",
+      "<bos> the garden <eos> along the through <eos> passengers the into <eos> harbour the <bos> the door <eos> along the through <eos> passengers"
+    ]
+  },
+  "config": {
+    "pca_dim": 128,
+    "seed": 0,
+    "fit_n": 227,
+    "eval_n": 98,
+    "n_units": 325,
+    "note": "PCA fit on fit split only; Procrustes fit on fit split only."
+  },
+  "corpus": {
+    "n_sentences": 44,
+    "train": 30,
+    "test": 14,
+    "vocab": 130
+  },
+  "note": "HDC sequence memory (additive binding/bundling) over frozen PRH-aligned static embeddings. No neural LM training. No model used for generation."
+}

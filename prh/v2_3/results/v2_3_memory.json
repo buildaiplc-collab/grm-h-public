@@ -1,0 +1,394 @@
+{
+  "rows": [
+    {
+      "name": "v22_lossy",
+      "metric": "top1",
+      "value": 1.0,
+      "n": 100
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "top5",
+      "value": 1.0,
+      "n": 100
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "lost",
+      "value": 0.0,
+      "n": 100
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "max_part",
+      "value": 14.0,
+      "n": 100
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "avg_part",
+      "value": 3.125,
+      "n": 100
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "std_part",
+      "value": 4.292071178347349,
+      "n": 100
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "top1",
+      "value": 1.0,
+      "n": 100
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "top5",
+      "value": 1.0,
+      "n": 100
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "lost",
+      "value": 0.0,
+      "n": 100
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "max_part",
+      "value": 14.0,
+      "n": 100
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "avg_part",
+      "value": 3.125,
+      "n": 100
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "std_part",
+      "value": 4.292071178347349,
+      "n": 100
+    },
+    {
+      "name": "bundled_baseline",
+      "metric": "top1",
+      "value": 0.28,
+      "n": 100
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "top1",
+      "value": 0.9733333333333334,
+      "n": 500
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "top5",
+      "value": 0.9766666666666667,
+      "n": 500
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "lost",
+      "value": 6.0,
+      "n": 500
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "max_part",
+      "value": 32.0,
+      "n": 500
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "avg_part",
+      "value": 7.967741935483871,
+      "n": 500
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "std_part",
+      "value": 9.409959963466788,
+      "n": 500
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "top1",
+      "value": 0.9866666666666667,
+      "n": 500
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "top5",
+      "value": 0.99,
+      "n": 500
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "lost",
+      "value": 0.0,
+      "n": 500
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "max_part",
+      "value": 38.0,
+      "n": 500
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "avg_part",
+      "value": 8.064516129032258,
+      "n": 500
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "std_part",
+      "value": 9.683492717892745,
+      "n": 500
+    },
+    {
+      "name": "bundled_baseline",
+      "metric": "top1",
+      "value": 0.02666666666666667,
+      "n": 500
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "top1",
+      "value": 0.9633333333333334,
+      "n": 1000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "top5",
+      "value": 0.97,
+      "n": 1000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "lost",
+      "value": 20.0,
+      "n": 1000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "max_part",
+      "value": 32.0,
+      "n": 1000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "avg_part",
+      "value": 7.84,
+      "n": 1000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "std_part",
+      "value": 11.23451823622179,
+      "n": 1000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "top1",
+      "value": 0.9866666666666667,
+      "n": 1000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "top5",
+      "value": 0.9933333333333333,
+      "n": 1000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "lost",
+      "value": 0.0,
+      "n": 1000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "max_part",
+      "value": 39.0,
+      "n": 1000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "avg_part",
+      "value": 8.0,
+      "n": 1000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "std_part",
+      "value": 11.605515929936075,
+      "n": 1000
+    },
+    {
+      "name": "bundled_baseline",
+      "metric": "top1",
+      "value": 0.0033333333333333335,
+      "n": 1000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "top1",
+      "value": 0.29333333333333333,
+      "n": 5000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "top5",
+      "value": 0.30333333333333334,
+      "n": 5000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "lost",
+      "value": 3462.0,
+      "n": 5000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "max_part",
+      "value": 32.0,
+      "n": 5000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "avg_part",
+      "value": 2.4608,
+      "n": 5000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "std_part",
+      "value": 8.288719042168097,
+      "n": 5000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "top1",
+      "value": 0.9666666666666667,
+      "n": 5000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "top5",
+      "value": 0.98,
+      "n": 5000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "lost",
+      "value": 0.0,
+      "n": 5000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "max_part",
+      "value": 192.0,
+      "n": 5000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "avg_part",
+      "value": 8.0,
+      "n": 5000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "std_part",
+      "value": 29.916416897750306,
+      "n": 5000
+    },
+    {
+      "name": "bundled_baseline",
+      "metric": "top1",
+      "value": 0.0,
+      "n": 5000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "top1",
+      "value": 0.15666666666666668,
+      "n": 10000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "top5",
+      "value": 0.15666666666666668,
+      "n": 10000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "lost",
+      "value": 8336.0,
+      "n": 10000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "max_part",
+      "value": 32.0,
+      "n": 10000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "avg_part",
+      "value": 1.3312,
+      "n": 10000
+    },
+    {
+      "name": "v22_lossy",
+      "metric": "std_part",
+      "value": 6.248896427370196,
+      "n": 10000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "top1",
+      "value": 0.9633333333333334,
+      "n": 10000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "top5",
+      "value": 0.9766666666666667,
+      "n": 10000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "lost",
+      "value": 0.0,
+      "n": 10000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "max_part",
+      "value": 359.0,
+      "n": 10000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "avg_part",
+      "value": 8.0,
+      "n": 10000
+    },
+    {
+      "name": "v23_noloss",
+      "metric": "std_part",
+      "value": 42.70724528695336,
+      "n": 10000
+    },
+    {
+      "name": "bundled_baseline",
+      "metric": "top1",
+      "value": 0.0,
+      "n": 10000
+    }
+  ]
+}

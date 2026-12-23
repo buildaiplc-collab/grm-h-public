@@ -1,0 +1,22 @@
+{
+  "n_units": 100500,
+  "seed": 0,
+  "categories": {
+    "symbol": 609,
+    "vocab": 1631,
+    "relation": 119,
+    "ambiguous": 35,
+    "sentence": 13739,
+    "reasoning": 12567,
+    "conversation": 17,
+    "multilingual": 14,
+    "structured": 2752,
+    "synthetic_compositional": 69017
+  },
+  "sources": {
+    "programmatic": 31455,
+    "curated_template": 28,
+    "synthetic_template": 69017
+  },
+  "note": "Programmatically assembled diverse dataset; includes curated seeds, templates, structured records, and labeled synthetic compositional expansions. No model inference used."
+}

@@ -1,0 +1,3099 @@
+{
+  "n_rows": 403,
+  "n_units": 325,
+  "fit_n": 227,
+  "eval_n": 98,
+  "rows": [
+    {
+      "section": "prh_geometry",
+      "metric": "cka",
+      "value": 0.6645201594787671,
+      "layer": "static"
+    },
+    {
+      "section": "prh_geometry",
+      "metric": "rsa_spearman",
+      "value": 0.2104266468898344,
+      "layer": "static"
+    },
+    {
+      "section": "prh_geometry",
+      "metric": "nn_overlap_at5",
+      "value": 0.3870769230769231,
+      "layer": "static"
+    },
+    {
+      "section": "prh_geometry",
+      "metric": "nn_overlap_at10",
+      "value": 0.40338461538461545,
+      "layer": "static"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "cka",
+      "value": 0.8350921215820771,
+      "layer": "static",
+      "kind": "char"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "rsa_spearman",
+      "value": 0.7579861265410532,
+      "layer": "static",
+      "kind": "char"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "nn_overlap_at5",
+      "value": 0.648421052631579,
+      "layer": "static",
+      "kind": "char"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "cka",
+      "value": 0.6921924058069994,
+      "layer": "static",
+      "kind": "word"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "rsa_spearman",
+      "value": -0.03375159081620153,
+      "layer": "static",
+      "kind": "word"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "nn_overlap_at5",
+      "value": 0.23548387096774193,
+      "layer": "static",
+      "kind": "word"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "cka",
+      "value": 0.9252369678866017,
+      "layer": "static",
+      "kind": "phrase"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "rsa_spearman",
+      "value": 0.7060093320586179,
+      "layer": "static",
+      "kind": "phrase"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "nn_overlap_at5",
+      "value": 0.6416666666666666,
+      "layer": "static",
+      "kind": "phrase"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "cka",
+      "value": 0.959317299242928,
+      "layer": "static",
+      "kind": "combo"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "rsa_spearman",
+      "value": 0.7266289633332896,
+      "layer": "static",
+      "kind": "combo"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "nn_overlap_at5",
+      "value": 0.6600000000000001,
+      "layer": "static",
+      "kind": "combo"
+    },
+    {
+      "section": "prh_geometry_bootstrap",
+      "metric": "cka",
+      "value": 0.6916011608365819,
+      "layer": "static",
+      "ci_lo": 0.6559183698502035,
+      "ci_hi": 0.722229056832655
+    },
+    {
+      "section": "prh_geometry_bootstrap",
+      "metric": "rsa_spearman",
+      "value": 0.22080731238212442,
+      "layer": "static",
+      "ci_lo": 0.14422941750117363,
+      "ci_hi": 0.30032673742343236
+    },
+    {
+      "section": "prh_geometry",
+      "metric": "cka",
+      "value": 0.32287884467531264,
+      "layer": "contextual"
+    },
+    {
+      "section": "prh_geometry",
+      "metric": "rsa_spearman",
+      "value": 0.07008844834622192,
+      "layer": "contextual"
+    },
+    {
+      "section": "prh_geometry",
+      "metric": "nn_overlap_at5",
+      "value": 0.18030769230769234,
+      "layer": "contextual"
+    },
+    {
+      "section": "prh_geometry",
+      "metric": "nn_overlap_at10",
+      "value": 0.24,
+      "layer": "contextual"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "cka",
+      "value": 0.47824925167845617,
+      "layer": "contextual",
+      "kind": "char"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "rsa_spearman",
+      "value": 0.45589999805714165,
+      "layer": "contextual",
+      "kind": "char"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "nn_overlap_at5",
+      "value": 0.2652631578947368,
+      "layer": "contextual",
+      "kind": "char"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "cka",
+      "value": 0.23003714406029,
+      "layer": "contextual",
+      "kind": "word"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "rsa_spearman",
+      "value": 0.0579501142327133,
+      "layer": "contextual",
+      "kind": "word"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "nn_overlap_at5",
+      "value": 0.11290322580645161,
+      "layer": "contextual",
+      "kind": "word"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "cka",
+      "value": 0.7495587324530923,
+      "layer": "contextual",
+      "kind": "phrase"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "rsa_spearman",
+      "value": 0.6133257230918508,
+      "layer": "contextual",
+      "kind": "phrase"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "nn_overlap_at5",
+      "value": 0.5499999999999999,
+      "layer": "contextual",
+      "kind": "phrase"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "cka",
+      "value": 0.5260173188245598,
+      "layer": "contextual",
+      "kind": "combo"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "rsa_spearman",
+      "value": 0.2939539074562497,
+      "layer": "contextual",
+      "kind": "combo"
+    },
+    {
+      "section": "prh_geometry_by_kind",
+      "metric": "nn_overlap_at5",
+      "value": 0.37,
+      "layer": "contextual",
+      "kind": "combo"
+    },
+    {
+      "section": "prh_geometry_bootstrap",
+      "metric": "cka",
+      "value": 0.33549649795944914,
+      "layer": "contextual",
+      "ci_lo": 0.28748255732602984,
+      "ci_hi": 0.3831273071370907
+    },
+    {
+      "section": "prh_geometry_bootstrap",
+      "metric": "rsa_spearman",
+      "value": 0.08149949906266471,
+      "layer": "contextual",
+      "ci_lo": 0.028944222849961444,
+      "ci_hi": 0.13729003079407168
+    },
+    {
+      "section": "prh_control",
+      "metric": "cka_shuffled",
+      "value": 0.18140122112574514,
+      "layer": "static"
+    },
+    {
+      "section": "prh_control",
+      "metric": "rsa_shuffled",
+      "value": -0.0033827594738228893,
+      "layer": "static"
+    },
+    {
+      "section": "prh_control",
+      "metric": "nn5_shuffled",
+      "value": 0.020307692307692308,
+      "layer": "static"
+    },
+    {
+      "section": "prh_control",
+      "metric": "cka_random",
+      "value": 0.8019961470954728,
+      "layer": "static"
+    },
+    {
+      "section": "prh_control",
+      "metric": "rsa_random",
+      "value": -0.003099880236619234,
+      "layer": "static"
+    },
+    {
+      "section": "prh_control",
+      "metric": "nn5_random",
+      "value": 0.009846153846153846,
+      "layer": "static"
+    },
+    {
+      "section": "prh_control",
+      "metric": "cka_same_model_self",
+      "value": 1.0,
+      "layer": "static"
+    },
+    {
+      "section": "prh_control",
+      "metric": "nn5_same_model_self",
+      "value": 1.0,
+      "layer": "static"
+    },
+    {
+      "section": "prh_control",
+      "metric": "cka_shuffled",
+      "value": 0.03782852606205681,
+      "layer": "contextual"
+    },
+    {
+      "section": "prh_control",
+      "metric": "rsa_shuffled",
+      "value": 0.0889918817058357,
+      "layer": "contextual"
+    },
+    {
+      "section": "prh_control",
+      "metric": "nn5_shuffled",
+      "value": 0.014769230769230769,
+      "layer": "contextual"
+    },
+    {
+      "section": "prh_control",
+      "metric": "cka_random",
+      "value": 0.8019961470954728,
+      "layer": "contextual"
+    },
+    {
+      "section": "prh_control",
+      "metric": "rsa_random",
+      "value": -0.003099880236619234,
+      "layer": "contextual"
+    },
+    {
+      "section": "prh_control",
+      "metric": "nn5_random",
+      "value": 0.009846153846153846,
+      "layer": "contextual"
+    },
+    {
+      "section": "prh_control",
+      "metric": "cka_same_model_self",
+      "value": 1.0,
+      "layer": "contextual"
+    },
+    {
+      "section": "prh_control",
+      "metric": "nn5_same_model_self",
+      "value": 1.0,
+      "layer": "contextual"
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.6099973320960999,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 4.926817200612277e-05,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.5755102040816326,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.6326540725295069,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.6064366102218628,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 0.006914755795150995,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.6183673469387756,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.6538096799877505,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 64
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_nn5_eval",
+      "value": 0.37346938775510213,
+      "layer": "static",
+      "dim": 64
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.02040816326530612,
+      "layer": "static",
+      "dim": 64,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.02040816326530612,
+      "layer": "static",
+      "dim": 64,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.6573949456214905,
+      "layer": "static",
+      "dim": 64,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.010788346640765667,
+      "layer": "static",
+      "dim": 64,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 0.6989223957061768,
+      "layer": "static",
+      "dim": 64,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.4591836734693877,
+      "layer": "static",
+      "dim": 64,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.6513850688934326,
+      "layer": "static",
+      "dim": 64,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.010788345709443092,
+      "layer": "static",
+      "dim": 64,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 0.6988986134529114,
+      "layer": "static",
+      "dim": 64,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.4612244897959184,
+      "layer": "static",
+      "dim": 64,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.5204081632653061,
+      "layer": "static",
+      "dim": 64,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.8469387755102041,
+      "layer": "static",
+      "dim": 64,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.42857142857142855,
+      "layer": "static",
+      "dim": 64,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.7959183673469388,
+      "layer": "static",
+      "dim": 64,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "fit_split_aligned_cosine",
+      "value": 0.7230693697929382,
+      "layer": "static",
+      "dim": 64,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "eval_split_aligned_cosine",
+      "value": 0.6573949456214905,
+      "layer": "static",
+      "dim": 64,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_cosine",
+      "value": 1.0,
+      "layer": "static",
+      "dim": 64,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_nn5",
+      "value": 1.0,
+      "layer": "static",
+      "dim": 64,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_cosine",
+      "value": -0.015060055069625378,
+      "layer": "static",
+      "dim": 64
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_nn5",
+      "value": 0.46122448979591835,
+      "layer": "static",
+      "dim": 64
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_cosine_eval",
+      "value": 0.00443212129175663,
+      "layer": "static",
+      "dim": 64
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_nn5_eval",
+      "value": 0.46122448979591835,
+      "layer": "static",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.6599955558776855,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 4.482015719986521e-05,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.6020408163265306,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.8819089123641153,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.6671414971351624,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 0.006162967998534441,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.6387755102040816,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.8817074761720547,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 128
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_nn5_eval",
+      "value": 0.42857142857142866,
+      "layer": "static",
+      "dim": 128
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.030612244897959183,
+      "layer": "static",
+      "dim": 128,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.02040816326530612,
+      "layer": "static",
+      "dim": 128,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.6318032145500183,
+      "layer": "static",
+      "dim": 128,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.005781028885394335,
+      "layer": "static",
+      "dim": 128,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 0.7492639422416687,
+      "layer": "static",
+      "dim": 128,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.4918367346938777,
+      "layer": "static",
+      "dim": 128,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.6271398067474365,
+      "layer": "static",
+      "dim": 128,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.005781028885394335,
+      "layer": "static",
+      "dim": 128,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 0.7489020228385925,
+      "layer": "static",
+      "dim": 128,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.4979591836734694,
+      "layer": "static",
+      "dim": 128,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.7244897959183674,
+      "layer": "static",
+      "dim": 128,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.9183673469387755,
+      "layer": "static",
+      "dim": 128,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.6122448979591837,
+      "layer": "static",
+      "dim": 128,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.9183673469387755,
+      "layer": "static",
+      "dim": 128,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "fit_split_aligned_cosine",
+      "value": 0.8161941170692444,
+      "layer": "static",
+      "dim": 128,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "eval_split_aligned_cosine",
+      "value": 0.6318032145500183,
+      "layer": "static",
+      "dim": 128,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_cosine",
+      "value": 1.0,
+      "layer": "static",
+      "dim": 128,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_nn5",
+      "value": 1.0,
+      "layer": "static",
+      "dim": 128,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_cosine",
+      "value": -0.015745703130960464,
+      "layer": "static",
+      "dim": 128
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_nn5",
+      "value": 0.4938775510204082,
+      "layer": "static",
+      "dim": 128
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_cosine_eval",
+      "value": -0.004014324396848679,
+      "layer": "static",
+      "dim": 128
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_nn5_eval",
+      "value": 0.4938775510204082,
+      "layer": "static",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.7326481938362122,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 3.732092591235414e-05,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.6448979591836735,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.9999999999999991,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.7626577615737915,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 0.004783100448548794,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.7,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.9999999999999994,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 256
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_nn5_eval",
+      "value": 0.44081632653061237,
+      "layer": "static",
+      "dim": 256
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.01020408163265306,
+      "layer": "static",
+      "dim": 256,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.01020408163265306,
+      "layer": "static",
+      "dim": 256,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.5986429452896118,
+      "layer": "static",
+      "dim": 256,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.0031417948193848133,
+      "layer": "static",
+      "dim": 256,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 0.8144326210021973,
+      "layer": "static",
+      "dim": 256,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.4653061224489796,
+      "layer": "static",
+      "dim": 256,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.5961524844169617,
+      "layer": "static",
+      "dim": 256,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.003143654204905033,
+      "layer": "static",
+      "dim": 256,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 0.8148526549339294,
+      "layer": "static",
+      "dim": 256,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.473469387755102,
+      "layer": "static",
+      "dim": 256,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.6836734693877551,
+      "layer": "static",
+      "dim": 256,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.9183673469387755,
+      "layer": "static",
+      "dim": 256,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.6530612244897959,
+      "layer": "static",
+      "dim": 256,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.9591836734693877,
+      "layer": "static",
+      "dim": 256,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "fit_split_aligned_cosine",
+      "value": 0.9320693612098694,
+      "layer": "static",
+      "dim": 256,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "eval_split_aligned_cosine",
+      "value": 0.5986429452896118,
+      "layer": "static",
+      "dim": 256,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_cosine",
+      "value": 0.974583089351654,
+      "layer": "static",
+      "dim": 256,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_nn5",
+      "value": 1.0,
+      "layer": "static",
+      "dim": 256,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_cosine",
+      "value": -0.0107687683776021,
+      "layer": "static",
+      "dim": 256
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_nn5",
+      "value": 0.4653061224489796,
+      "layer": "static",
+      "dim": 256
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_cosine_eval",
+      "value": -0.001302253222092986,
+      "layer": "static",
+      "dim": 256
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_nn5_eval",
+      "value": 0.46122448979591835,
+      "layer": "static",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.778925359249115,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 3.1975196179701015e-05,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.6693877551020407,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.9999999999999998,
+      "layer": "static",
+      "model": "minicpm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.8590133190155029,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 0.0030384589917957783,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.7448979591836735,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 1.0,
+      "layer": "static",
+      "model": "smollm",
+      "dim": 512
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_nn5_eval",
+      "value": 0.4428571428571429,
+      "layer": "static",
+      "dim": 512
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.01020408163265306,
+      "layer": "static",
+      "dim": 512,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.0,
+      "layer": "static",
+      "dim": 512,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.490640252828598,
+      "layer": "static",
+      "dim": 512,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.001991914352402091,
+      "layer": "static",
+      "dim": 512,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 1.0339454412460327,
+      "layer": "static",
+      "dim": 512,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.4734693877551021,
+      "layer": "static",
+      "dim": 512,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.4920191168785095,
+      "layer": "static",
+      "dim": 512,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.0019797298591583967,
+      "layer": "static",
+      "dim": 512,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 1.0272148847579956,
+      "layer": "static",
+      "dim": 512,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.47755102040816333,
+      "layer": "static",
+      "dim": 512,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.41836734693877553,
+      "layer": "static",
+      "dim": 512,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.8367346938775511,
+      "layer": "static",
+      "dim": 512,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.5306122448979592,
+      "layer": "static",
+      "dim": 512,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.9387755102040817,
+      "layer": "static",
+      "dim": 512,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "fit_split_aligned_cosine",
+      "value": 0.9320693612098694,
+      "layer": "static",
+      "dim": 512,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "eval_split_aligned_cosine",
+      "value": 0.490640252828598,
+      "layer": "static",
+      "dim": 512,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_cosine",
+      "value": 0.8091618418693542,
+      "layer": "static",
+      "dim": 512,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_nn5",
+      "value": 1.0,
+      "layer": "static",
+      "dim": 512,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_cosine",
+      "value": 0.000755507790017873,
+      "layer": "static",
+      "dim": 512
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_nn5",
+      "value": 0.4653061224489796,
+      "layer": "static",
+      "dim": 512
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_cosine_eval",
+      "value": -0.004757620394229889,
+      "layer": "static",
+      "dim": 512
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_nn5_eval",
+      "value": 0.45918367346938777,
+      "layer": "static",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.8157755732536316,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 0.00016078334010671824,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.7346938775510204,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.7610170738753561,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.989471435546875,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 2.1446438040584326e-05,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.8959183673469387,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.99421396953834,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 64
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_nn5_eval",
+      "value": 0.18979591836734697,
+      "layer": "contextual",
+      "dim": 64
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.0,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.01020408163265306,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.5668239593505859,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.014211858622729778,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 1.0643196105957031,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.31836734693877555,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.5246289968490601,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.014211856760084629,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 0.9156158566474915,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.3102040816326531,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.11224489795918367,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.37755102040816324,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.1326530612244898,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.30612244897959184,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "fit_split_aligned_cosine",
+      "value": 0.5774667859077454,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "eval_split_aligned_cosine",
+      "value": 0.5668239593505859,
+      "layer": "contextual",
+      "dim": 64,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_cosine",
+      "value": 1.0,
+      "layer": "contextual",
+      "dim": 64,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_nn5",
+      "value": 1.0,
+      "layer": "contextual",
+      "dim": 64,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_cosine",
+      "value": 0.11175943911075592,
+      "layer": "contextual",
+      "dim": 64
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_nn5",
+      "value": 0.31836734693877555,
+      "layer": "contextual",
+      "dim": 64
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_cosine_eval",
+      "value": 0.15603318810462952,
+      "layer": "contextual",
+      "dim": 64
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_nn5_eval",
+      "value": 0.31836734693877555,
+      "layer": "contextual",
+      "dim": 64
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.8379691243171692,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 0.00014323255163617432,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.7530612244897957,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.9068289549826506,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.9916141033172607,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 1.7126443708548322e-05,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.9040816326530612,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.9996918979655535,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 128
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_nn5_eval",
+      "value": 0.19387755102040816,
+      "layer": "contextual",
+      "dim": 128
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.0,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.01020408163265306,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.5525600910186768,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.007347055710852146,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 1.0990084409713745,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.31428571428571433,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.5064008235931396,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.007347055710852146,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 0.947065532207489,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.3122448979591837,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.1836734693877551,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.40816326530612246,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.16326530612244897,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.35714285714285715,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "fit_split_aligned_cosine",
+      "value": 0.5866218209266663,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "eval_split_aligned_cosine",
+      "value": 0.5525600910186768,
+      "layer": "contextual",
+      "dim": 128,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_cosine",
+      "value": 1.0,
+      "layer": "contextual",
+      "dim": 128,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_nn5",
+      "value": 1.0,
+      "layer": "contextual",
+      "dim": 128,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_cosine",
+      "value": 0.12349916994571686,
+      "layer": "contextual",
+      "dim": 128
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_nn5",
+      "value": 0.3142857142857144,
+      "layer": "contextual",
+      "dim": 128
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_cosine_eval",
+      "value": 0.1545647233724594,
+      "layer": "contextual",
+      "dim": 128
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_nn5_eval",
+      "value": 0.32653061224489793,
+      "layer": "contextual",
+      "dim": 128
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.8612638115882874,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 0.00012419944687280804,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.7551020408163264,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.9999999999999991,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.9932045340538025,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 1.3925284292781726e-05,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.9040816326530613,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.9999999999999994,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 256
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_nn5_eval",
+      "value": 0.19795918367346937,
+      "layer": "contextual",
+      "dim": 256
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.0,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.01020408163265306,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.5376256108283997,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.003796792821958661,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 1.1369507312774658,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.31428571428571433,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.48753470182418823,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.0037963329814374447,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 0.9788488149642944,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.31224489795918375,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.1836734693877551,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.4387755102040816,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.1836734693877551,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.4489795918367347,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "fit_split_aligned_cosine",
+      "value": 0.5944164395332336,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "eval_split_aligned_cosine",
+      "value": 0.5376256108283997,
+      "layer": "contextual",
+      "dim": 256,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_cosine",
+      "value": 0.9849779009819031,
+      "layer": "contextual",
+      "dim": 256,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_nn5",
+      "value": 1.0,
+      "layer": "contextual",
+      "dim": 256,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_cosine",
+      "value": 0.11647377908229828,
+      "layer": "contextual",
+      "dim": 256
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_nn5",
+      "value": 0.3122448979591837,
+      "layer": "contextual",
+      "dim": 256
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_cosine_eval",
+      "value": 0.15182135999202728,
+      "layer": "contextual",
+      "dim": 256
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_nn5_eval",
+      "value": 0.31836734693877555,
+      "layer": "contextual",
+      "dim": 256
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.8836236000061035,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 0.00010574940824881196,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.7693877551020407,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.9999999999999997,
+      "layer": "contextual",
+      "model": "minicpm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_cosine",
+      "value": 0.9957008361816406,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "recon_mse",
+      "value": 8.864144547260366e-06,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "nn_preservation_at5",
+      "value": 0.9,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 512
+    },
+    {
+      "section": "pca_retention",
+      "metric": "cum_variance_fit",
+      "value": 0.9999999999999998,
+      "layer": "contextual",
+      "model": "smollm",
+      "dim": 512
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_nn5_eval",
+      "value": 0.20612244897959184,
+      "layer": "contextual",
+      "dim": 512
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.0,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "unaligned_retrieval_top1_eval",
+      "value": 0.01020408163265306,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.5215576887130737,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.001964733935892582,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 1.178805947303772,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.3122448979591837,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_cosine",
+      "value": 0.4673651456832886,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "aligned_mse",
+      "value": 0.0019646266009658575,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "relative_residual",
+      "value": 1.0134166479110718,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "nn_overlap_at5",
+      "value": 0.3122448979591837,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "smollm_to_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.1836734693877551,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.41836734693877553,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "minicpm_query_smollm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top1_eval",
+      "value": 0.17346938775510204,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment",
+      "metric": "retrieval_top5_eval",
+      "value": 0.41836734693877553,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "smollm_query_minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "fit_split_aligned_cosine",
+      "value": 0.5944164395332336,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "eval_split_aligned_cosine",
+      "value": 0.5215576887130737,
+      "layer": "contextual",
+      "dim": 512,
+      "direction": "minicpm_to_smollm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_cosine",
+      "value": 0.902934730052948,
+      "layer": "contextual",
+      "dim": 512,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "same_model_nn5",
+      "value": 1.0,
+      "layer": "contextual",
+      "dim": 512,
+      "model": "minicpm"
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_cosine",
+      "value": 0.11605842411518097,
+      "layer": "contextual",
+      "dim": 512
+    },
+    {
+      "section": "alignment_control",
+      "metric": "random_orthogonal_nn5",
+      "value": 0.31428571428571433,
+      "layer": "contextual",
+      "dim": 512
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_cosine_eval",
+      "value": 0.15062947571277618,
+      "layer": "contextual",
+      "dim": 512
+    },
+    {
+      "section": "alignment_control",
+      "metric": "shuffled_fit_nn5_eval",
+      "value": 0.3204081632653062,
+      "layer": "contextual",
+      "dim": 512
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "nn_preservation_at5",
+      "value": 0.6612244897959183,
+      "name": "continuous_pca",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "purity_eval",
+      "value": 0.7857142857142857,
+      "name": "continuous_pca",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "continuous_pca",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "dropout_50_recall",
+      "value": 0.8620689655172413,
+      "name": "continuous_pca",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "dropout_90_recall",
+      "value": 0.41379310344827586,
+      "name": "continuous_pca",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "nn_preservation_at5",
+      "value": 0.7489795918367346,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "purity_eval",
+      "value": 0.75,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "dropout_50_recall",
+      "value": 1.0,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "dropout_90_recall",
+      "value": 1.0,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "nn_preservation_at5",
+      "value": 0.42857142857142855,
+      "name": "binary_pca",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "purity_eval",
+      "value": 0.5357142857142857,
+      "name": "binary_pca",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "binary_pca",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "dropout_50_recall",
+      "value": 1.0,
+      "name": "binary_pca",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "dropout_90_recall",
+      "value": 1.0,
+      "name": "binary_pca",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "nn_preservation_at5",
+      "value": 0.6857142857142857,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "purity_eval",
+      "value": 0.8214285714285714,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "dropout_50_recall",
+      "value": 1.0,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_A_minicpm_only",
+      "metric": "dropout_90_recall",
+      "value": 0.8620689655172413,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "minicpm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "nn_preservation_at5",
+      "value": 0.8795918367346938,
+      "name": "continuous_pca",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "purity_eval",
+      "value": 0.32142857142857145,
+      "name": "continuous_pca",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "continuous_pca",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "dropout_50_recall",
+      "value": 0.27586206896551724,
+      "name": "continuous_pca",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "dropout_90_recall",
+      "value": 0.20689655172413793,
+      "name": "continuous_pca",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "nn_preservation_at5",
+      "value": 0.8693877551020407,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "purity_eval",
+      "value": 0.32142857142857145,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "dropout_50_recall",
+      "value": 1.0,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "dropout_90_recall",
+      "value": 1.0,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "nn_preservation_at5",
+      "value": 0.2979591836734694,
+      "name": "binary_pca",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "purity_eval",
+      "value": 0.35714285714285715,
+      "name": "binary_pca",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "binary_pca",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "dropout_50_recall",
+      "value": 1.0,
+      "name": "binary_pca",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "dropout_90_recall",
+      "value": 1.0,
+      "name": "binary_pca",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "nn_preservation_at5",
+      "value": 0.8795918367346938,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "purity_eval",
+      "value": 0.32142857142857145,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "dropout_50_recall",
+      "value": 0.6551724137931034,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_B_smollm_only",
+      "metric": "dropout_90_recall",
+      "value": 0.6551724137931034,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "smollm"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "nn_preservation_at5",
+      "value": 1.0,
+      "name": "continuous",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "purity_eval",
+      "value": 0.4642857142857143,
+      "name": "continuous",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "continuous",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "dropout_50_recall",
+      "value": 0.7586206896551724,
+      "name": "continuous",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "dropout_90_recall",
+      "value": 0.5517241379310345,
+      "name": "continuous",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "nn_preservation_at5",
+      "value": 0.9081632653061225,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "purity_eval",
+      "value": 0.4642857142857143,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "dropout_50_recall",
+      "value": 1.0,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "dropout_90_recall",
+      "value": 1.0,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "nn_preservation_at5",
+      "value": 0.9897959183673469,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "purity_eval",
+      "value": 0.4642857142857143,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "dropout_50_recall",
+      "value": 0.9655172413793104,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "dropout_90_recall",
+      "value": 0.6551724137931034,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "combined_smollm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "nn_preservation_at5",
+      "value": 1.0,
+      "name": "continuous",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "purity_eval",
+      "value": 0.4642857142857143,
+      "name": "continuous",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "continuous",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "dropout_50_recall",
+      "value": 0.7586206896551724,
+      "name": "continuous",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "dropout_90_recall",
+      "value": 0.4482758620689655,
+      "name": "continuous",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "nn_preservation_at5",
+      "value": 0.9306122448979592,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "purity_eval",
+      "value": 0.4642857142857143,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "dropout_50_recall",
+      "value": 1.0,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "dropout_90_recall",
+      "value": 1.0,
+      "name": "bipolar_rp10k",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "nn_preservation_at5",
+      "value": 0.9836734693877551,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "purity_eval",
+      "value": 0.42857142857142855,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "retrieval_self_top1",
+      "value": 1.0,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "dropout_50_recall",
+      "value": 1.0,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_D_combined",
+      "metric": "dropout_90_recall",
+      "value": 0.7931034482758621,
+      "name": "hybrid",
+      "layer": "contextual",
+      "model": "combined_minicpm_space"
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top1_eval",
+      "value": 0.1836734693877551,
+      "rep": "continuous",
+      "direction": "minicpm_query_smollm_mem",
+      "aligned": true
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top5_eval",
+      "value": 0.4387755102040816,
+      "rep": "continuous",
+      "direction": "minicpm_query_smollm_mem",
+      "aligned": true
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top1_eval",
+      "value": 0.1836734693877551,
+      "rep": "continuous",
+      "direction": "smollm_query_minicpm_mem",
+      "aligned": true
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top5_eval",
+      "value": 0.4489795918367347,
+      "rep": "continuous",
+      "direction": "smollm_query_minicpm_mem",
+      "aligned": true
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top1_eval",
+      "value": 0.0,
+      "rep": "continuous",
+      "direction": "minicpm_query_smollm_mem",
+      "aligned": false
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top5_eval",
+      "value": 0.02040816326530612,
+      "rep": "continuous",
+      "direction": "minicpm_query_smollm_mem",
+      "aligned": false
+    },
+    {
+      "section": "exp_E_cross_retrieval_control",
+      "metric": "top1_shuffled_target",
+      "value": 0.0,
+      "rep": "continuous"
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top1_eval",
+      "value": 0.0,
+      "rep": "bipolar_rp10k",
+      "direction": "minicpm_query_smollm_mem",
+      "aligned": true
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top5_eval",
+      "value": 0.01020408163265306,
+      "rep": "bipolar_rp10k",
+      "direction": "minicpm_query_smollm_mem",
+      "aligned": true
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top1_eval",
+      "value": 0.0,
+      "rep": "bipolar_rp10k",
+      "direction": "smollm_query_minicpm_mem",
+      "aligned": true
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top5_eval",
+      "value": 0.0,
+      "rep": "bipolar_rp10k",
+      "direction": "smollm_query_minicpm_mem",
+      "aligned": true
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top1_eval",
+      "value": 0.01020408163265306,
+      "rep": "bipolar_rp10k",
+      "direction": "minicpm_query_smollm_mem",
+      "aligned": false
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top5_eval",
+      "value": 0.02040816326530612,
+      "rep": "bipolar_rp10k",
+      "direction": "minicpm_query_smollm_mem",
+      "aligned": false
+    },
+    {
+      "section": "exp_E_cross_retrieval_control",
+      "metric": "top1_shuffled_target",
+      "value": 0.0,
+      "rep": "bipolar_rp10k"
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top1_eval",
+      "value": 0.19387755102040816,
+      "rep": "hybrid",
+      "direction": "minicpm_query_smollm_mem",
+      "aligned": true
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top5_eval",
+      "value": 0.4387755102040816,
+      "rep": "hybrid",
+      "direction": "minicpm_query_smollm_mem",
+      "aligned": true
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top1_eval",
+      "value": 0.1836734693877551,
+      "rep": "hybrid",
+      "direction": "smollm_query_minicpm_mem",
+      "aligned": true
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top5_eval",
+      "value": 0.4489795918367347,
+      "rep": "hybrid",
+      "direction": "smollm_query_minicpm_mem",
+      "aligned": true
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top1_eval",
+      "value": 0.0,
+      "rep": "hybrid",
+      "direction": "minicpm_query_smollm_mem",
+      "aligned": false
+    },
+    {
+      "section": "exp_E_cross_retrieval",
+      "metric": "top5_eval",
+      "value": 0.02040816326530612,
+      "rep": "hybrid",
+      "direction": "minicpm_query_smollm_mem",
+      "aligned": false
+    },
+    {
+      "section": "exp_E_cross_retrieval_control",
+      "metric": "top1_shuffled_target",
+      "value": 0.0,
+      "rep": "hybrid"
+    },
+    {
+      "section": "exp_C_alignment",
+      "metric": "retrieval_top1_unaligned",
+      "value": 0.0,
+      "dim": 256
+    },
+    {
+      "section": "exp_C_alignment",
+      "metric": "retrieval_top1_aligned",
+      "value": 0.1836734693877551,
+      "dim": 256
+    },
+    {
+      "section": "exp_C_alignment",
+      "metric": "retrieval_top5_unaligned",
+      "value": 0.02040816326530612,
+      "dim": 256
+    },
+    {
+      "section": "exp_C_alignment",
+      "metric": "retrieval_top5_aligned",
+      "value": 0.4387755102040816,
+      "dim": 256
+    },
+    {
+      "section": "exp_C_alignment",
+      "metric": "nn5_unaligned",
+      "value": 0.19795918367346937,
+      "dim": 256
+    },
+    {
+      "section": "exp_C_alignment",
+      "metric": "nn5_aligned",
+      "value": 0.19999999999999998,
+      "dim": 256
+    },
+    {
+      "section": "exp_C_alignment",
+      "metric": "retrieval_top1_unaligned",
+      "value": 0.0,
+      "dim": 512
+    },
+    {
+      "section": "exp_C_alignment",
+      "metric": "retrieval_top1_aligned",
+      "value": 0.1836734693877551,
+      "dim": 512
+    },
+    {
+      "section": "exp_C_alignment",
+      "metric": "retrieval_top5_unaligned",
+      "value": 0.02040816326530612,
+      "dim": 512
+    },
+    {
+      "section": "exp_C_alignment",
+      "metric": "retrieval_top5_aligned",
+      "value": 0.41836734693877553,
+      "dim": 512
+    },
+    {
+      "section": "exp_C_alignment",
+      "metric": "nn5_unaligned",
+      "value": 0.20612244897959184,
+      "dim": 512
+    },
+    {
+      "section": "exp_C_alignment",
+      "metric": "nn5_aligned",
+      "value": 0.21020408163265303,
+      "dim": 512
+    }
+  ],
+  "config": {
+    "seed": 42,
+    "split": "70/30 deterministic permute",
+    "layers_evaluated": [
+      "static_token_embd",
+      "contextual_last_pooling"
+    ],
+    "limitation": "per-transformer-block hidden states not extracted; only embedding layer and final pooled hidden state compared"
+  }
+}
