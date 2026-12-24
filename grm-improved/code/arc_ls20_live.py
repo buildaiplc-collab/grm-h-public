@@ -39,7 +39,7 @@ def draw():
     canvas.create_text(8, 64 * CELL + 8, anchor='nw', fill='#e5e7eb', font=('Consolas', 11, 'bold'),
         text=f"step={steps} levels={levels}/{win_levels} state={frame.state} visited={len(agent.visited)} tried={len(agent.tried)}")
     canvas.create_text(8, 64 * CELL + 32, anchor='nw', fill='#9ca3af', font=('Consolas', 10),
-        text=f"GRM-H frontier+WM | CTM ticks={agent.last_ticks} GRM2 surprise={agent.last_grm2_e:.2f} | {status}")
+        text=f"GRM-H frontier+WM | CTM ticks={agent.last_ticks} GRM2 surprise={agent.last_grm2_e:.2f} | guidance: {getattr(agent,'last_guidance','-')} | {status}")
     canvas.create_text(8, 64 * CELL + 54, anchor='nw', fill='#9ca3af', font=('Consolas', 10),
         text="Space pause | +/- speed | R reset agent+env")
 

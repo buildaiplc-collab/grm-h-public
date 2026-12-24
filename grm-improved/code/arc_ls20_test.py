@@ -113,14 +113,15 @@ def make_env():
     return env, frame
 
 class FrontierAgent:
-    def __init__(self, use_wm=True, seed=0):
-        self.use_wm = use_wm
+    def __init__(self, use_wm=True, seed=0, guidance=True):
+        self.use_wm = use_wm; self.guidance = guidance
         self.rng = random.Random(seed)
         self.visited = set(); self.tried = set()
         self.wm = WM() if use_wm else None
         self.grm1 = GRM1Core(decay_a=0.5, decay_b=0.85) if (use_wm and GRM1Core is not None) else None
         self.grm2 = GRM2DeltaState(d_k=32, d_v=32, alpha=0.98, beta=0.85) if (use_wm and GRM2DeltaState is not None) else None
         self.last_grm2_e = 0.0; self.last_ticks = 1
+        self.last_guidance = '-'; self.last_n_untried = 0
     def _apply_grm(self, a):
         av = TOK[int(a)]
         if self.grm1 is not None:
@@ -134,33 +135,42 @@ class FrontierAgent:
         sh = state_hash(grid); self.visited.add(sh)
         untried = [a for a in avail if (sh, a) not in self.tried]
         hv = hdc_frame(grid) if self.use_wm else None
+        self.last_guidance = 'no-wm'
+        self.last_n_untried = len(untried)
         if untried and self.rng.random() > 0.25:
-            if self.use_wm and self.rng.random() < 0.6 and hv is not None:
+            if self.use_wm and self.guidance and self.rng.random() < 0.6 and hv is not None:
                 scored = [(self.wm.predict_next(hv, a)[1], a) for a in untried]
                 mn = min(s for s, _a in scored)
                 best = [a for s, a in scored if s == mn]
                 a = self.rng.choice(best)
+                self.last_guidance = f'GUIDED minerr={mn:.2f} of {len(untried)} untried'
             else:
                 a = self.rng.choice(untried)
+                self.last_guidance = f'random-untried ({len(untried)} left)'
         elif untried:
             a = self.rng.choice(untried)
+            self.last_guidance = f'random-untried ({len(untried)} left)'
         else:
             # all tried from here: min-error (ours) or random (plain)
             if self.use_wm and hv is not None:
                 scored = [(self.wm.predict_next(hv, a)[1], a) for a in avail]
                 a = min(scored)[1]
+                self.last_guidance = f'fallback minerr={min(scored)[0]:.2f} (none untried)'
             else:
                 a = self.rng.choice(avail)
+                self.last_guidance = 'random (none untried)'
         self.tried.add((sh, int(a)))
         return int(a), hv, sh
 
-def run_agent(kind, max_steps=MAX_STEPS):
+def run_agent(kind, max_steps=MAX_STEPS, seed=0, stop_level=0):
     env, frame = make_env()
     grid = frame_grid(frame)
     if kind == 'ours':
-        agent = FrontierAgent(use_wm=True, seed=0)
+        agent = FrontierAgent(use_wm=True, seed=seed, guidance=True)
+    elif kind == 'ours_noguide':
+        agent = FrontierAgent(use_wm=True, seed=seed, guidance=False)
     elif kind == 'plain':
-        agent = FrontierAgent(use_wm=False, seed=0)
+        agent = FrontierAgent(use_wm=False, seed=seed, guidance=False)
     else:
         agent = None
     rng = random.Random(123)
@@ -186,6 +196,9 @@ def run_agent(kind, max_steps=MAX_STEPS):
         if lv > prev_levels:
             levels_done_at.append(t); prev_levels = lv
             print(f"  [{kind}] level {lv} completed at step {t}", flush=True)
+            if stop_level and lv >= stop_level:
+                print(f"RESULT {{'kind': '{kind}', 'steps': t, 'levels': lv, 'won': False, 'levels_at': {levels_done_at}}}", flush=True)
+                return {'kind': kind, 'steps': t, 'levels': lv, 'won': False, 'levels_at': levels_done_at}
         if frame.state == GameState.WIN or lv >= int(frame.win_levels):
             print(f"[{kind}] WIN all levels at step {t} ({time.time()-t0:.0f}s)", flush=True)
             return {'kind': kind, 'steps': t, 'levels': lv, 'won': True, 'levels_at': levels_done_at}
@@ -202,9 +215,18 @@ def run_agent(kind, max_steps=MAX_STEPS):
 
 if __name__ == '__main__':
     which = sys.argv[1] if len(sys.argv) > 1 else 'all'
-    kinds = ['ours', 'plain', 'random'] if which == 'all' else [which]
-    for k in kinds:
-        print(f"=== {k} ===", flush=True)
-        r = run_agent(k)
-        print(f"RESULT {r}", flush=True)
-    print("ALL DONE", flush=True)
+    if which == 'ablation':
+        # Isolate world-model guidance: ours (guidance on) vs ours_noguide (wm records, random choice) vs plain (no wm)
+        for seed in range(5):
+            for k in ('ours', 'ours_noguide', 'plain'):
+                print(f"=== ablation seed={seed} kind={k} ===", flush=True)
+                r = run_agent(k, max_steps=6000, seed=seed, stop_level=1)
+                print(f"ABLATION seed={seed} {r}", flush=True)
+        print("ABLATION DONE", flush=True)
+    else:
+        kinds = ['ours', 'plain', 'random'] if which == 'all' else [which]
+        for k in kinds:
+            print(f"=== {k} ===", flush=True)
+            r = run_agent(k)
+            print(f"RESULT {r}", flush=True)
+        print("ALL DONE", flush=True)
