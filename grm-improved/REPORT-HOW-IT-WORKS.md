@@ -148,6 +148,24 @@ level 2 within the cap — ours cycles known transitions there, plain is still
 expanding its visited set at cap. Full-game (7 levels) completion: not yet
 achieved by any agent here.
 
+**Guidance ablation** (stop at level 1, cap 6,000 steps; 5 agent seeds):
+guidance-on (ours) / guidance-off (world model records, random frontier
+choice) / plain (no world model):
+
+| Seed | Ours (guidance) | Ours no-guide | Plain |
+|---|---:|---:|---:|
+| 0 | **1,427** | DNF | 2,544 |
+| 1 | DNF | DNF | DNF |
+| 2 | DNF | DNF | DNF |
+| 3 | DNF | DNF | DNF |
+| 4 | DNF | DNF | DNF |
+
+Only seed 0 was solved by anyone within cap. Guidance-on was fastest there,
+but with a single success cell total the world-model guidance effect is
+**not established** — ls20 level-1 completion under frontier exploration is
+seed-luck dominated at this cap. (Note no-guide still differs from plain in
+the all-tried fallback, so the three arms are not perfectly matched.)
+
 ## 4. Earlier results preserved in this repo
 
 - Pong control (expert-trained, critical occlusion): adelic_mixed_strict
