@@ -133,8 +133,20 @@ Wrapper: pip `arc-agi` 0.9.8 (`Arcade.make('ls20')`, downloaded locally).
 Game: LS20, 7 levels (`win_levels=7`), available actions ACTION1-4.
 Live viewer: `code/arc_ls20_live.py` (frame `(1,64,64)` stack; `GameAction`
 must be constructed via an id->member map — `GameAction(1)`/`from_id` fail
-before enum iteration). Headless comparison (ours vs plain vs random,
-`code/arc_ls20_test.py`) is implemented; full-run results pending.
+before enum iteration).
+
+Headless comparison (15,000-step cap each, same harness):
+| Agent | Level 1 completed at | Levels by cap | Visited states |
+|---|---:|---:|---:|
+| GRM-H frontier+WM (ours) | **1,427 steps** | 1 (stalls on L2, visited plateaus at 1,555) | 1,555 |
+| PlainFrontier (no HDC/GRM/WM) | 2,544 steps | 1 (still expanding: 2,532 visited) | 2,532 |
+| Random | never | 0 | — |
+
+Ours solves level 1 ~1.8x faster than plain frontier (min-prediction-error
+frontier ordering); Random never solves it. Neither frontier agent finishes
+level 2 within the cap — ours cycles known transitions there, plain is still
+expanding its visited set at cap. Full-game (7 levels) completion: not yet
+achieved by any agent here.
 
 ## 4. Earlier results preserved in this repo
 
