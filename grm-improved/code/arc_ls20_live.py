@@ -4,7 +4,8 @@ import tkinter as tk
 HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location("arc_ls20_test", os.path.join(HERE, "arc_ls20_test.py"))
 mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
-FrontierAgent = mod.FrontierAgent; make_env = mod.make_env; frame_grid = mod.frame_grid
+FrontierAgent = mod.FrontierAgent; make_env = mod.make_env; frame_grid = mod.frame_grid; state_hash = mod.state_hash
+ActiveInferenceAgent = mod.ActiveInferenceAgent
 GameAction = mod.GameAction; GameState = mod.GameState
 ACTION_BY_ID = mod.ACTION_BY_ID
 
@@ -13,7 +14,7 @@ PALETTE = ['#000000','#0074D9','#FF4136','#2ECC40','#FFDC00','#AAAAAA','#F012BE'
 CELL = 9
 env, frame = make_env()
 grid = frame_grid(frame)
-agent = FrontierAgent(use_wm=True, seed=0)
+agent = ActiveInferenceAgent(seed=0)
 prev_hv = None; prev_a = None
 steps = 0; levels = int(frame.levels_completed); win_levels = int(frame.win_levels)
 running = {'go': True, 'per_tick': 2}
@@ -50,14 +51,17 @@ def tick():
     try:
         for _ in range(running['per_tick']):
             avail = list(frame.available_actions) or [1, 2, 3, 4]
-            a, hv, _sh = agent.choose(grid, avail)
+            a, hv, cur_sh = agent.choose(grid, avail)
             agent._apply_grm(a)
             if prev_hv is not None:
                 _e, tk_ = agent.wm.observe(prev_hv, prev_a, hv); agent.last_ticks = tk_
+            lv_before = int(frame.levels_completed)
             frame = env.step(ACTION_BY_ID[int(a)])
             grid = frame_grid(frame); steps += 1
             prev_hv, prev_a = hv, a
             levels = int(frame.levels_completed)
+            if hasattr(agent, 'observe_transition'):
+                agent.observe_transition(cur_sh, a, state_hash(grid), goal=(levels > lv_before))
             if frame.state == GameState.WIN or levels >= win_levels:
                 status = f"WIN at step {steps}!"
                 print(f"ls20 WIN at step {steps}", flush=True)
@@ -84,7 +88,7 @@ def on_key(e):
         running['per_tick'] = max(1, running['per_tick'] // 2)
     elif e.keysym == 'r':
         env, frame = make_env(); grid = frame_grid(frame)
-        agent = FrontierAgent(use_wm=True, seed=0); prev_hv = None; prev_a = None; steps = 0; status = 'playing'
+        agent = ActiveInferenceAgent(seed=0); prev_hv = None; prev_a = None; steps = 0; status = 'playing'
     draw()
 
 root.bind('<Key>', on_key)

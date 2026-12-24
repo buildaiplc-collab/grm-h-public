@@ -162,6 +162,50 @@ class FrontierAgent:
         self.tried.add((sh, int(a)))
         return int(a), hv, sh
 
+class ActiveInferenceAgent(FrontierAgent):
+    """GRM-H chooses actions by active inference (expected free energy), using its
+    PREVIOUSLY LEARNED transition model (counts over experienced (state,action)->next).
+
+    G(a) = ambiguity H(P(next|s,a))                      (avoid unpredictable outcomes)
+         - 2 * epistemic novelty 1/(1+count(s,a))        (seek informative transitions)
+         - pragmatic novelty of predicted next states    (seek unvisited/goal states)
+    Unseen (s,a): world-model prediction error is the ambiguity prior.
+    Selection is deterministic argmin G (ties broken by agent RNG).
+    """
+    def __init__(self, seed=0):
+        super().__init__(use_wm=True, seed=seed, guidance=False)
+        self.trans = {}; self.state_counts = {}; self.goal_states = set(); self.last_G = {}
+    def observe_transition(self, prev_sh, a, next_sh, goal=False):
+        d = self.trans.setdefault((prev_sh, int(a)), {})
+        d[next_sh] = d.get(next_sh, 0) + 1
+        self.state_counts[next_sh] = self.state_counts.get(next_sh, 0) + 1
+        if goal:
+            self.goal_states.add(next_sh)
+    def choose(self, grid, avail):
+        sh = state_hash(grid); self.visited.add(sh)
+        hv = hdc_frame(grid)
+        scores = {}
+        for a in avail:
+            cnt = self.trans.get((sh, int(a)), {})
+            tot = sum(cnt.values())
+            if tot > 0:
+                probs = np.array(list(cnt.values()), dtype=np.float64) / tot
+                amb = float(-(probs * np.log(probs + 1e-12)).sum())
+                epis = 1.0 / (1.0 + tot)
+                prag = sum((c / tot) * (1.0 / (1.0 + self.state_counts.get(ns, 0)) + (2.0 if ns in self.goal_states else 0.0)) for ns, c in cnt.items())
+                G = amb - 2.0 * epis - 1.0 * prag
+            else:
+                err = self.wm.predict_next(hv, int(a))[1]
+                G = float(err) - 2.0 - 0.5
+            scores[int(a)] = float(G)
+        mn = min(scores.values())
+        best = [a for a, g in scores.items() if abs(g - mn) < 1e-9]
+        a = int(self.rng.choice(best))
+        self.last_G = {k: round(v, 3) for k, v in scores.items()}
+        self.last_guidance = f'ACTIVE-INFERENCE argminG a={a} G={scores[a]:.2f} all={self.last_G}'
+        self.tried.add((sh, int(a)))
+        return int(a), hv, sh
+
 def run_agent(kind, max_steps=MAX_STEPS, seed=0, stop_level=0):
     env, frame = make_env()
     grid = frame_grid(frame)
@@ -169,6 +213,8 @@ def run_agent(kind, max_steps=MAX_STEPS, seed=0, stop_level=0):
         agent = FrontierAgent(use_wm=True, seed=seed, guidance=True)
     elif kind == 'ours_noguide':
         agent = FrontierAgent(use_wm=True, seed=seed, guidance=False)
+    elif kind == 'active':
+        agent = ActiveInferenceAgent(seed=seed)
     elif kind == 'plain':
         agent = FrontierAgent(use_wm=False, seed=seed, guidance=False)
     else:
@@ -183,16 +229,18 @@ def run_agent(kind, max_steps=MAX_STEPS, seed=0, stop_level=0):
         if kind == 'random':
             a = rng.choice(avail); hv = None
         else:
-            a, hv, _sh = agent.choose(grid, avail)
+            a, hv, cur_sh = agent.choose(grid, avail)
             if agent.use_wm:
                 agent._apply_grm(a)
                 if prev_hv is not None:
                     _e, tk = agent.wm.observe(prev_hv, prev_a, hv); agent.last_ticks = tk
         frame = env.step(ACTION_BY_ID[int(a)])
         grid = frame_grid(frame)
-        if kind == 'ours':
+        if kind != 'random' and getattr(agent, 'use_wm', False):
             prev_hv, prev_a = hv, a
         lv = int(frame.levels_completed)
+        if kind != 'random' and hasattr(agent, 'observe_transition'):
+            agent.observe_transition(cur_sh, a, state_hash(grid), goal=(lv > prev_levels))
         if lv > prev_levels:
             levels_done_at.append(t); prev_levels = lv
             print(f"  [{kind}] level {lv} completed at step {t}", flush=True)
@@ -204,7 +252,7 @@ def run_agent(kind, max_steps=MAX_STEPS, seed=0, stop_level=0):
             return {'kind': kind, 'steps': t, 'levels': lv, 'won': True, 'levels_at': levels_done_at}
         if frame.state == GameState.GAME_OVER:
             frame = env.reset(); grid = frame_grid(frame)
-            if kind == 'ours': prev_hv = None; prev_a = None
+            if kind != 'random' and getattr(agent, 'use_wm', False): prev_hv = None; prev_a = None
         if t % 3000 == 0:
             extra = f" visited={len(agent.visited)}" if agent is not None else ""
             print(f"  [{kind}] @{t} levels={lv}{extra}", flush=True)
@@ -215,7 +263,13 @@ def run_agent(kind, max_steps=MAX_STEPS, seed=0, stop_level=0):
 
 if __name__ == '__main__':
     which = sys.argv[1] if len(sys.argv) > 1 else 'all'
-    if which == 'ablation':
+    if which == 'active5':
+        for seed in range(5):
+            print(f"=== active seed={seed} ===", flush=True)
+            r = run_agent('active', max_steps=6000, seed=seed, stop_level=1)
+            print(f"ACTIVE seed={seed} {r}", flush=True)
+        print("ACTIVE DONE", flush=True)
+    elif which == 'ablation':
         # Isolate world-model guidance: ours (guidance on) vs ours_noguide (wm records, random choice) vs plain (no wm)
         for seed in range(5):
             for k in ('ours', 'ours_noguide', 'plain'):

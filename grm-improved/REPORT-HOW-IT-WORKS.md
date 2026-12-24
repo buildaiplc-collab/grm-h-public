@@ -166,6 +166,25 @@ but with a single success cell total the world-model guidance effect is
 seed-luck dominated at this cap. (Note no-guide still differs from plain in
 the all-tried fallback, so the three arms are not perfectly matched.)
 
+**Active-inference variant** (action chosen by argmin expected free energy
+from the learned transition counts: ambiguity − epistemic novelty −
+pragmatic novelty; world-model prior for unseen pairs; no coin flips except
+ties), same cap/protocol:
+
+| Seed | Active-inference | Best previous (any variant) |
+|---|---:|---:|
+| 0 | DNF (2,915 visited) | ours-guidance 1,427 |
+| 1 | **4,428** | DNF (all) |
+| 2 | **3,898** | DNF (all) |
+| 3 | DNF | DNF |
+| 4 | DNF | DNF |
+
+Active inference is the only variant to solve seeds 1–2 (2/5 vs 1/5 for
+guidance-frontier and plain), but it DNF'd seed 0 where both frontier
+variants solved. With rare-event counts this small, treat it as promising,
+not proven: EFE selection changes *which* states get explored (active
+visited ~2,900–3,000 in DNF seeds) rather than guaranteeing faster coverage.
+
 ## 4. Earlier results preserved in this repo
 
 - Pong control (expert-trained, critical occlusion): adelic_mixed_strict
