@@ -57,12 +57,21 @@ def is_visible(s):
     return s['steps'] == 0
 
 def observe_view(s):
+    # small local window only: here + 4 neighbours + radius-2 ring. No global x,y.
+    # Entries 0..4 keep the original layout (here, up, right, down, left) for compatibility.
     x, y = s['x'], s['y']
     view = []
     for a in [0, 1, 2, 3]:
         dx, dy = DIRS[a]; nx, ny = x + dx, y + dy
         view.append('#' if not (0 <= nx < SIZE and 0 <= ny < SIZE) else grid[nx][ny])
-    return tuple([grid[x][y]] + view)
+    ring2 = []
+    for dx in (-2, -1, 0, 1, 2):
+        for dy in (-2, -1, 0, 1, 2):
+            if max(abs(dx), abs(dy)) != 2:
+                continue
+            nx, ny = x + dx, y + dy
+            ring2.append('#' if not (0 <= nx < SIZE and 0 <= ny < SIZE) else grid[nx][ny])
+    return tuple([grid[x][y]] + view + ring2)
 
 def step_env(s, a):
     if s['done']:
@@ -93,7 +102,7 @@ def hdc_view(obs):
     hv = np.zeros(HD, dtype=np.float32)
     names = ['HERE', 'UP', 'RIGHT', 'DOWN', 'LEFT']
     for i, val in enumerate(obs):
-        role = TOK.get(names[i], TOK['BEGIN'])
+        role = TOK.get(names[i], TOK['BEGIN']) if i < len(names) else TOK['BEGIN']
         valhv = TOK.get(str(val), TOK['.'])
         hv += np.roll(role, i * 13) * valhv
     return np.where(hv >= 0, 1.0, -1.0).astype(np.float32)
@@ -195,15 +204,23 @@ class ScratchExplorer:
             if view[1 + a] == '#':
                 continue
             cands.append((a, (self.rel[0] + dx, self.rel[1] + dy)))
+        hv = hdc_view(view)
         if not cands:
             a, nrel = 0, self.rel
         else:
             unvis = [c for c in cands if c[1] not in self.visited]
             if unvis and self.rng.random() > 0.25:
-                a, nrel = self.rng.choice(unvis)
+                if self.rng.random() < 0.6:
+                    # GRM-H differentiator: uncertainty reduction = frontier move whose
+                    # outcome the world model predicts with LOWEST error (most reducible)
+                    scored = [(self.wm.predict_next(hv, ca)[1], ca, nr) for ca, nr in unvis]
+                    mn = min(s for s, _ca, _nr in scored)
+                    best = [(ca, nr) for s, ca, nr in scored if s == mn]
+                    a, nrel = self.rng.choice(best)
+                else:
+                    a, nrel = self.rng.choice(unvis)
             else:
                 a, nrel = self.rng.choice(cands)
-        hv = hdc_view(view)
         if self._prev_hv is not None:
             self.wm.observe(self._prev_hv, self._prev_a, hv)
         self._prev_hv, self._prev_a = hv, a
@@ -240,6 +257,45 @@ class ScratchExplorer:
         return path_acts
 
 # --- Competitor AIs for the learning-speed race (same maze, same view sensor, from scratch) ---
+class PlainFrontierLearner:
+    """Plain frontier explorer WITH relative map, but NO HDC/GRM/world-model.
+    Same exploration policy/sensor as the GRM-H explorer; isolates what GRM-H adds."""
+    name = 'PlainFrontier'
+    def __init__(self, seed=999):
+        self.s = reset(); self.rel = (0, 0); self.map = {}; self.visited = set()
+        self.visited_true = set(); self.goal_rel = None; self.found_step = None
+        self.steps_total = 0; self.ep_steps = 0; self.rng = random.Random(seed)
+    @property
+    def done(self):
+        return self.found_step is not None
+    def step(self):
+        if self.done:
+            return True
+        view = observe_view(self.s)
+        self.map[self.rel] = view; self.visited.add(self.rel)
+        self.visited_true.add((self.s['x'], self.s['y']))
+        if view[0] == 'G':
+            self.goal_rel = self.rel; self.found_step = self.steps_total; return True
+        cands = []
+        for a, (dx, dy) in DIRS.items():
+            if view[1 + a] == '#': continue
+            cands.append((a, (self.rel[0] + dx, self.rel[1] + dy)))
+        if not cands:
+            a, nrel = 0, self.rel
+        else:
+            unvis = [c for c in cands if c[1] not in self.visited]
+            if unvis and self.rng.random() > 0.25:
+                a, nrel = self.rng.choice(unvis)
+            else:
+                a, nrel = self.rng.choice(cands)
+        self.s = step_env(self.s, a); self.rel = nrel
+        self.steps_total += 1; self.ep_steps += 1
+        if self.s['done'] and not self.s['won']:
+            self.s = reset(); self.rel = (0, 0); self.ep_steps = 0
+        elif self.ep_steps > 1500:
+            self.s = reset(); self.rel = (0, 0); self.ep_steps = 0
+        return False
+
 class RandomLearner:
     """Random walk among non-wall neighbours (uses view sensor, no memory/map)."""
     name = 'Random'
@@ -440,6 +496,7 @@ canvas.pack()
 explorer = ScratchExplorer()
 rand_learner = RandomLearner()
 q_learner = QLearner()
+plain_learner = PlainFrontierLearner()
 agent = None
 phase = 'learn'   # 'learn' -> 'solve'
 state = reset()
@@ -452,9 +509,15 @@ def _center(i, j):
 
 def draw():
     canvas.delete('all')
+    cur = explorer.s if phase == 'learn' else state
+    R_VIEW = 2  # only this small part is visible; the rest is darkness
     for i in range(SIZE):
         for j in range(SIZE):
             x0, y0 = j * CELL, i * CELL
+            lit = max(abs(i - cur['x']), abs(j - cur['y'])) <= R_VIEW
+            if not lit:
+                canvas.create_rectangle(x0, y0, x0 + CELL, y0 + CELL, fill='#020617', outline='')
+                continue
             ch = grid[i][j]
             if ch == '#':
                 canvas.create_rectangle(x0, y0, x0 + CELL, y0 + CELL, fill='black', outline='')
@@ -463,18 +526,21 @@ def draw():
                 if phase == 'learn' and (i, j) in explorer.visited_true:
                     fill = '#fde68a'  # explored (learned) cells
                 canvas.create_rectangle(x0, y0, x0 + CELL, y0 + CELL, fill=fill, outline='')
-    canvas.create_rectangle(1, 1, SIZE * CELL - 1, SIZE * CELL - 1, outline='black', width=3)
+    canvas.create_rectangle(1, 1, SIZE * CELL - 1, SIZE * CELL - 1, outline='#334155', width=3)
     if phase == 'solve' and len(trail) > 1:
         pts = []
         for (ti, tj) in trail:
-            pts.extend(_center(ti, tj))
-        canvas.create_line(pts, fill='#f59e0b', width=3, smooth=True)
-    gx, gy = _center(*GOAL)
-    canvas.create_text(gx, gy, text='★', fill='#16a34a', font=('Consolas', 16, 'bold'))
+            if max(abs(ti - cur['x']), abs(tj - cur['y'])) <= R_VIEW:
+                pts.extend(_center(ti, tj))
+        if len(pts) > 3:
+            canvas.create_line(pts, fill='#f59e0b', width=3, smooth=True)
+    if max(abs(GOAL[0] - cur['x']), abs(GOAL[1] - cur['y'])) <= R_VIEW:
+        gx, gy = _center(*GOAL)
+        canvas.create_text(gx, gy, text='★', fill='#16a34a', font=('Consolas', 16, 'bold'))
     for (ei, ej) in [ENTRANCE, EXIT]:
-        cx, cy = _center(ei, ej)
-        canvas.create_oval(cx - 6, cy - 6, cx + 6, cy + 6, fill='#ef4444', outline='#991b1b', width=2)
-    cur = explorer.s if phase == 'learn' else state
+        if max(abs(ei - cur['x']), abs(ej - cur['y'])) <= R_VIEW:
+            cx, cy = _center(ei, ej)
+            canvas.create_oval(cx - 6, cy - 6, cx + 6, cy + 6, fill='#ef4444', outline='#991b1b', width=2)
     cx, cy = _center(cur['x'], cur['y'])
     arrow = '?' if phase == 'learn' else DIRS_ARROW.get(agent.last_action if agent else None, '•')
     canvas.create_oval(cx - 10, cy - 10, cx + 10, cy + 10, fill='#2563eb', outline='white', width=3)
@@ -484,7 +550,7 @@ def draw():
         canvas.create_text(10, y0, anchor='nw', fill='#fbbf24', font=('Consolas', 11, 'bold'),
             text=f"LEARN FROM SCRATCH (no teacher): exploring... steps={explorer.steps_total} learned_cells={len(explorer.visited)} goal_found={explorer.done}")
         canvas.create_text(10, y0 + 24, anchor='nw', fill='#9ca3af', font=('Consolas', 9),
-            text="Input: local view sensor only (no x,y). Yellow = learned cells. Beliefs written live as embeddings -> maze_beliefs_embeddings.npz")
+            text="Sees ONLY a small 5x5 part around it; rest is darkness. No x,y. Yellow = learned cells (when lit). Beliefs -> maze_beliefs_embeddings.npz")
         canvas.create_text(10, y0 + 46, anchor='nw', fill='#93c5fd', font=('Consolas', 9),
             text="Then: solution GENERATED from its own explored trajectory (loop-pruned) -> SOLVE beginning-only (GRM-1/2 + adelic WM + CTM trace).")
     else:
@@ -515,6 +581,8 @@ def _draw_race_panel():
          len(rand_learner.visited_true) / 144.0, f"cells={len(rand_learner.visited_true)} no memory", '#f472b6'),
         ('Tabular Q (view state)', q_learner.steps_total, q_learner.found_step,
          min(1.0, len(q_learner.Q) / 200.0), f"states={len(q_learner.Q)} eps={q_learner.episodes} aliased", '#a78bfa'),
+        ('PlainFrontier (no HDC/GRM)', plain_learner.steps_total, plain_learner.found_step,
+         len(plain_learner.visited) / 144.0, f"cells={len(plain_learner.visited)} map only", '#34d399'),
     ]
     found = [(r[2], r[0]) for r in rows if r[2] is not None]
     winner = min(found)[1] if found else None
@@ -547,7 +615,7 @@ def step():
     if phase == 'learn':
         per_tick = 2 * SPEEDS[running['speed_idx']]  # default x1 = 2 steps/tick (slow, watchable)
         for _ in range(per_tick):
-            explorer.step(); rand_learner.step(); q_learner.step()
+            explorer.step(); rand_learner.step(); q_learner.step(); plain_learner.step()
             if explorer.done:
                 break
         explorer._bt = getattr(explorer, '_bt', 0) + 1
@@ -578,7 +646,7 @@ def _speed(delta):
     draw()
 
 def on_key(e):
-    global trail, phase, explorer, rand_learner, q_learner
+    global trail, phase, explorer, rand_learner, q_learner, plain_learner
     if e.keysym == 'space':
         running['go'] = not running['go']; draw()
     if e.keysym == 'r':
@@ -586,7 +654,7 @@ def on_key(e):
             global state
             state = reset(); agent.reset(); trail = [(state['x'], state['y'])]; draw()
         else:
-            explorer = ScratchExplorer(); rand_learner = RandomLearner(); q_learner = QLearner(); draw()
+            explorer = ScratchExplorer(); rand_learner = RandomLearner(); q_learner = QLearner(); plain_learner = PlainFrontierLearner(); draw()
     if e.keysym in ['plus', 'equal']:
         _speed(+1)
     if e.keysym == 'minus':

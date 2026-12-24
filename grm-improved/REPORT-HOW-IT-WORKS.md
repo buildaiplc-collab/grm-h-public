@@ -82,23 +82,59 @@ current 25x25 maze path length 60.)
   reinforcement when a hit occurs, small penalty on the last actions of a
   missed segment. No expert actions anywhere.
 
-### Pong race to 50 hits (measured, frozen-memory version)
-| Learner | Result |
-|---|---|
-| GRM-H (ours) | **50th hit at 5,571 steps** |
-| Tabular-Q (coarse bins) | 47 hits at that point |
-| Random | 24 hits at that point |
-
-### Greedy eval after learning (20,000 steps)
-| Learner | Hits | Misses |
+### Pong 10-seed final (train to 50 hits, then greedy eval 10k steps; advancing-trace code)
+| Learner | Steps to 50 hits (mean±std) | Greedy eval hits/10k (mean±std) |
 |---|---:|---:|
-| Ours | 221 | 446 |
-| Tabular-Q | 207 | 464 |
-| Random | 101 | 606 |
+| GRM-H (ours) | **5,900.4 ± 714.0** | **193.5 ± 29.8** |
+| Tabular-Q (coarse bins) | 6,159.6 ± 465.4 | 91.5 ± 19.7 |
+| Random | — | 52.9 ± 5.2 |
+
+Race-to-50 is essentially tied (ours faster on 5/10 seeds), but retained
+policy quality clearly favors ours: ~2.1x Q's eval hits, ahead on every seed.
+(Earlier single-seed frozen-memory run: ours 50th hit at 5,571 steps, Q at
+47 hits then; greedy 20k: ours 221 / Q 207 / Random 101.)
 
 Honest limits: best rally stayed at 1 in greedy eval for ours/Q (no long
-rallies yet); margins over Q are small. Free-form text generation remains
-incoherent without a language constraint layer (see earlier reports).
+rallies yet). Free-form text generation remains incoherent without a language
+constraint layer (see earlier reports).
+
+## 3b. Maze ablations: plain frontier baseline + darkness/guidance
+
+**PlainFrontier baseline** (same sensor/frontier policy/dead-reckoning map, NO
+HDC/GRM/world-model), radius-1 sensor, 10 seeds:
+
+| Metric | GRM-H explorer | PlainFrontier |
+|---|---:|---:|
+| Steps to goal | 23,699.8 ± 34,676.7 | identical seed-for-seed |
+| Solve length when found | generated 60 (9/10) | BFS-on-map 60 (9/10) |
+| Solve after map erasure | trace replay still works | BFS fails 0/10 |
+
+Exploration tie is expected: GRM recording is passive during exploration.
+GRM-H's deltas are representational (trace-memory solve, beliefs-as-embeddings).
+
+**Darkness (radius-2 sensor, rest of maze dark) + guidance**, 5 seeds,
+steps-to-goal (plain column is the same plain frontier with radius-2 sensor):
+
+| Seed | Plain | Max-error curiosity | Min-error (uncertainty reduction) |
+|---|---:|---:|---:|
+| 0 | 2,259 | 823 | 809 |
+| 1 | 739 | 24,616 | 7,157 |
+| 2 | 37,189 | 63,601 | 63,629 |
+| 3 | 11,907 | DNF@80k | DNF@80k |
+| 4 | 78,047 | DNF@80k | 6,266 |
+
+Neither guidance direction reliably beats plain frontier (min-error wins 2/5,
+max-error 1/5; both high-variance). The frontier+map policy dominates;
+prediction-error ordering mostly reshuffles luck on this maze.
+
+## 3c. ARC-AGI-3 ls20 (live test, in progress)
+
+Wrapper: pip `arc-agi` 0.9.8 (`Arcade.make('ls20')`, downloaded locally).
+Game: LS20, 7 levels (`win_levels=7`), available actions ACTION1-4.
+Live viewer: `code/arc_ls20_live.py` (frame `(1,64,64)` stack; `GameAction`
+must be constructed via an id->member map — `GameAction(1)`/`from_id` fail
+before enum iteration). Headless comparison (ours vs plain vs random,
+`code/arc_ls20_test.py`) is implemented; full-run results pending.
 
 ## 4. Earlier results preserved in this repo
 
